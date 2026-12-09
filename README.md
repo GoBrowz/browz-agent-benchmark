@@ -1,9 +1,9 @@
 # Browz agent benchmark
 
 The same Claude agent, with the same prompt, does the same 50 public web tasks twice: once through the
-[Browz](https://gobrowz.com) MCP server and once through a plain browser MCP. We score each run from the answer the
+[Browz](https://gobrowz.com/?ref=gh-benchmark) MCP server and once through a plain browser MCP. We score each run from the answer the
 agent gives, checked against a fixed expected value. This kit holds everything behind
-[gobrowz.com/agent-benchmark](https://gobrowz.com/agent-benchmark): the task list, the exact prompts, the runner for
+[gobrowz.com/agent-benchmark](https://gobrowz.com/agent-benchmark?ref=gh-benchmark): the task list, the exact prompts, the runner for
 both setups, the scorer and the raw logs of the run we published, so you can check our numbers and record your own.
 
 ## Our published run (2 Nov 2026)
@@ -48,7 +48,7 @@ A stopped run resumes where it stopped: run the same command again. Every option
 - **Your own Claude credential** in the environment: `ANTHROPIC_API_KEY`, or `CLAUDE_CODE_OAUTH_TOKEN` from
   `claude setup-token`. It is passed to `claude` through the environment only and never written to disk. A full run
   used about US$6 of API usage in our run (both setups).
-- **Browz** ([download](https://gobrowz.com/download)), free plan is enough. Pass the app (`Browz.app` on macOS),
+- **Browz** ([download](https://gobrowz.com/download?ref=gh-benchmark)), free plan is enough. Pass the app (`Browz.app` on macOS),
   the install folder on Windows, or the extracted AppImage on Linux. The kit starts Browz's own `browz-agent` and
   `browz-mcp` from it with a **new, empty data folder** (`BROWZ_KEYSTORE=off`, a random port), so your own profiles stay
   untouched. On macOS the engine is inside the app. On Windows and Linux the installer carries the engine
