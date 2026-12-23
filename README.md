@@ -169,4 +169,4 @@ submitted result that comes with its run folder, whatever it shows.
 
 ## License
 
-MIT, see [LICENSE](LICENSE); page text quoted in the logs stays with its owners. Copyright (c) 2026 Covenant Alpha Pty Ltd.
+MIT, see [LICENSE](LICENSE); page text quoted in the logs stays with its owners. Copyright (c) 2026 DIVDIO PTY LTD.

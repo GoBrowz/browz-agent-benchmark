@@ -20,7 +20,7 @@ body:
     attributes:
       label: Relationship to Browz
       options:
-        - Independent (no relationship with Covenant Alpha / Browz)
+        - Independent (no relationship with DIVDIO / Browz)
         - Browz customer or affiliate
         - Received something from Browz for this run (say what below)
         - Browz team
