@@ -38,7 +38,8 @@ That runs both setups on all 50 tasks (one lane each, side by side; about 30 min
 
 ```sh
 ANTHROPIC_API_KEY=<your key> ./run.sh /Applications/Browz.app runs/trial --tasks wiki-tungsten,arxiv-attention,mdn-teapot
-node bench.mjs --browz /Applications/Browz.app --out runs/x --dry-run    # prints the settings and prompts, runs nothing
+# prints the settings and prompts, runs nothing
+node bench.mjs --browz /Applications/Browz.app --out runs/x --dry-run
 ```
 
 A stopped run resumes where it stopped: run the same command again. Every option is listed at the top of `bench.mjs`.
@@ -105,8 +106,10 @@ the same MCP server from an installed Browz app.
 ## Check a run folder before you share it
 
 ```sh
-node redact.mjs runs/<date> --check     # scan only
-node redact.mjs runs/<date>             # redact in place, then scan
+# scan only
+node redact.mjs runs/<date> --check
+# redact in place, then scan
+node redact.mjs runs/<date>
 ```
 
 The runner already passes every record through `redact.mjs` before writing it. It removes:
