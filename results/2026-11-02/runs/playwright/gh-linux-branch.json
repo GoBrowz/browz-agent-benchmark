@@ -1,0 +1,138 @@
+{
+ "setup": "playwright",
+ "taskId": "gh-linux-branch",
+ "startedAt": "2026-11-02T09:01:22.173Z",
+ "exitCode": 0,
+ "timedOut": false,
+ "wallMs": 25544,
+ "error": null,
+ "init": {
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.316",
+  "tools": 39,
+  "mcp_servers": [
+   {
+    "name": "playwright",
+    "status": "connected",
+    "source": "dynamic"
+   }
+  ]
+ },
+ "calls": [
+  {
+   "id": "[redacted-id]",
+   "name": "ToolSearch",
+   "input": {
+    "query": "select:mcp__playwright__browser_navigate,mcp__playwright__browser_snapshot",
+    "max_results": 5
+   },
+   "resultText": "\n",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__playwright__browser_navigate",
+   "input": {
+    "url": "https://github.com/torvalds/linux"
+   },
+   "resultText": "### Ran Playwright code\n```js\nawait page.goto('https://github.com/torvalds/linux');\n```\n### Page\n- Page URL: https://github.com/torvalds/linux\n- Page Title: GitHub - torvalds/linux: Linux kernel source tree · GitHub\n### Snapshot\n- [Snapshot](.playwright-mcp/page-2026-11-02T09-01-35-961Z.yml)",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__playwright__browser_snapshot",
+   "input": {
+    "depth": 30
+   },
+   "resultText": "<persisted-output>\nOutput too large (51.3KB). Full output saved to: [redacted-path]\n\nPreview (first 2KB):\n[\n  {\n    \"type\": \"text\",\n    \"text\": \"### Page\\n- Page URL: https://github.com/torvalds/linux\\n- Page Title: GitHub - torvalds/linux: Linux kernel source tree · GitHub\\n- Console: 1 errors, 0 warnings\\n### Snapshot\\n```yaml\\n- generic [ref=e2]:\\n  - generic [ref=e3]:\\n    - link \\\"Skip to content\\\" [ref=e4] [cursor=pointer]:\\n      - /url: \\\"#start-of-content\\\"\\n    - banner [ref=e9]:\\n      - heading \\\"Navigation Menu\\\" [level=2] [ref=e10]\\n      - generic [ref=e11]:\\n        - link \\\"Homepage\\\" [ref=e14] [cursor=pointer]:\\n          - /url: /\\n        - generic [ref=e17]:\\n          - navigation \\\"Global\\\" [ref=e18]:\\n            - list [ref=e19]:\\n              - listitem [ref=e20]:\\n                - button \\\"Products\\\" [ref=e22] [cursor=pointer]\\n              - listitem [ref=e25]:\\n                - button \\\"Developers\\\" [ref=e27] [cursor=pointer]\\n              - listitem [ref=e30]:\\n                - button \\\"Businesses\\\" [ref=e32] [cursor=pointer]\\n              - listitem [ref=e35]:\\n                - button \\\"Resources\\\" [ref=e37] [cursor=pointer]\\n              - listitem [ref=e40]:\\n                - link \\\"Pricing\\\" [ref=e41] [cursor=pointer]:\\n                  - /url: https://github.com/pricing\\n          - generic [ref=e42]:\\n            - button \\\"Search or jump to, type / to search\\\" [ref=e44] [cursor=pointer]:\\n              - generic [ref=e47]:\\n                - generic [ref=e48]: Search\\n                - generic [aria-hidden] [ref=e49]: /\\n            - generic [ref=e50]:\\n              - link \\\"Sign in\\\" [ref=e52] [cursor=pointer]:\\n                - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Ftorvalds%2Flinux\\n              - link \\\"Sign up\\\" [ref=e55] [cursor=pointer]:\\n                - /url: /signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=torvalds%2Flinux\\n              - button \\\"Appearance settings\\\" [ref=e58] [cursor=pointer]\\n  - main [ref=e65]:\\n  \n...\n</persisted-output>",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__playwright__browser_find",
+   "input": {
+    "query": "branch selector button"
+   },
+   "resultText": "### Error\nProvide either \"text\" or \"regex\" to search for.",
+   "isError": true
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__playwright__browser_find",
+   "input": {
+    "regex": "branch"
+   },
+   "resultText": "### Result\nFound 3 matches for /branch/:\n\n- generic [ref=e2]:\n  - main [ref=e65]:\n    - generic [ref=e125]:\n      - generic [ref=e156]:\n        - generic [ref=e159]:\n          - generic [ref=e160]:\n            - generic [ref=e161]:\n              - button \"master branch\" [ref=e163] [cursor=pointer]:\n                - generic [ref=e164]: master\n              - generic [ref=e168]:\n                - link [ref=e910] [cursor=pointer]:\n                  - /url: /torvalds/linux/branches\n                  - generic [ref=e911]:\n                    - strong [ref=e912]: \"1\"\n                    - text: Branch\n\n----\n\n- generic [ref=e2]:\n  - main [ref=e65]:\n    - generic [ref=e125]:\n      - generic [ref=e156]:\n        - generic [ref=e159]:\n          - generic [ref=e187]:\n            - generic [ref=e188]:\n              - table \"Folders and files\" [ref=e201]:\n                - rowgroup [ref=e202]:\n                  - row [ref=e1062]:\n                    - cell [ref=e512]:\n                      - link \"usr, (Directory)\" [ref=e519] [cursor=pointer]:\n                        - /url: /torvalds/linux/tree/master/usr\n                        - text: usr\n                    - cell [ref=e1063]:\n                      - link \"Merge branch 'kbuild-next-speedups' into kbuild-next\" [ref=e1066] [cursor=pointer]:\n                        - /url: /torvalds/linux/commit/997208ce9f43f01febac956cf9aeffe89945e3c1\n                    - cell \"2 weeks ago\" [ref=e1067]\n                  - row [ref=e1068]:",
+   "isError": false
+  }
+ ],
+ "finalText": "The repository page shows the branch selector set to \"master\". The repository has only 1 branch, so that is the default.\n\nANSWER: master\nBLOCKED: no",
+ "result": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 6,
+  "duration_ms": 17780,
+  "total_cost_usd": 0.0303371,
+  "usage": {
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 4099,
+   "cache_read_input_tokens": 97231,
+   "output_tokens": 419,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 4099,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 52,
+     "cache_read_input_tokens": 17597,
+     "cache_creation_input_tokens": 664,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 664
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ },
+ "images": 0,
+ "score": {
+  "id": "gh-linux-branch",
+  "group": "open",
+  "site": "GitHub",
+  "setup": "playwright",
+  "success": true,
+  "correct": true,
+  "visited": true,
+  "blocked": false,
+  "blockedSelf": false,
+  "signatures": [],
+  "answer": "master",
+  "steps": 5,
+  "turns": 6,
+  "tokens": {
+   "input": 14,
+   "output": 419,
+   "cacheRead": 97231,
+   "cacheCreate": 4099,
+   "total": 101763
+  },
+  "costUsd": 0.0303371,
+  "wallMs": 25544,
+  "timedOut": false,
+  "error": null
+ }
+}

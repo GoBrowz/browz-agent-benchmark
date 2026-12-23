@@ -1,0 +1,121 @@
+{
+ "setup": "browz",
+ "taskId": "zillow-austin",
+ "startedAt": "2026-11-02T09:24:19.555Z",
+ "exitCode": 0,
+ "timedOut": false,
+ "wallMs": 15014,
+ "error": null,
+ "init": {
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.316",
+  "tools": 50,
+  "mcp_servers": [
+   {
+    "name": "browz",
+    "status": "connected",
+    "source": "dynamic"
+   }
+  ]
+ },
+ "calls": [
+  {
+   "id": "[redacted-id]",
+   "name": "ToolSearch",
+   "input": {
+    "query": "select:mcp__browz__browz_navigate,mcp__browz__browz_snapshot",
+    "max_results": 5
+   },
+   "resultText": "\n",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__browz__browz_navigate",
+   "input": {
+    "id": "[redacted-profile-id]",
+    "url": "https://www.zillow.com/austin-tx/"
+   },
+   "resultText": "{\"frameId\":\"[redacted-id]\",\"loaded\":true,\"url\":\"https://www.zillow.com/austin-tx/\"}",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__browz__browz_snapshot",
+   "input": {
+    "id": "[redacted-profile-id]"
+   },
+   "resultText": "{\"snapshot\":\"- document \\\"Austin TX Real Estate - Austin TX Homes For Sale | Zillow\\\" [ref=e1]\\n  - link \\\"Skip main navigation\\\" [ref=e184] [url=\\\"https://www.zillow.com/austin-tx/#skip-topnav-target\\\"]\\n  - banner [ref=e186]\\n    - navigation \\\"main\\\" [ref=e188]\\n      - link \\\"Zillow Real Estate\\\" [ref=e193] [url=\\\"https://www.zillow.com/\\\"]\\n        - image \\\"Zillow logo\\\" [ref=e194]\\n      - list [ref=e206]\\n        - listitem [ref=e207] [level=1]\\n          - link \\\"Buy\\\" [ref=e208] [url=\\\"https://www.zillow.com/homes/for_sale/\\\"]\\n        - listitem [ref=e214] [level=1]\\n          - link \\\"Rent\\\" [ref=e215] [url=\\\"https://www.zillow.com/austin-tx/rentals/\\\"]\\n        - listitem [ref=e221] [level=1]\\n          - link \\\"Sell\\\" [ref=e222] [url=\\\"https://www.zillow.com/sell/\\\"]\\n        - listitem [ref=e228] [level=1]\\n          - link \\\"Get a mortgage\\\" [ref=e229] [url=\\\"https://www.zillow.com/homeloans/\\\"]\\n        - listitem [ref=e235] [level=1]\\n          - link \\\"Find an agent\\\" [ref=e236] [url=\\\"https://www.zillow.com/professionals/real-estate-agent-reviews/\\\"]\\n      - list [ref=e242]\\n        - listitem [ref=e243] [level=1]\\n          - link \\\"Manage rentals\\\" [ref=e244] [url=\\\"https://www.zillow.com/rental-manager/?source=topnav&itc=postbutton_sitenav\\\"]\\n        - listitem [ref=e250] [level=1]\\n          - link \\\"Advertise\\\" [ref=e251] [url=\\\"https://www.zillow.com/partners/advertise/\\\"]\\n      - list [ref=e253]\\n        - listitem [ref=e254] [level=1]\\n          - link \\\"Get help\\\" [ref=e255] [url=\\\"https://www.zillow.help/\\\"]\\n      - list [ref=e257]\\n        - listitem [ref=e258] [level=1]\\n          - link \\\"Sign in\\\" [ref=e259] [url=\\\"https://www.zillow.com/auth/user/login?login_mode=redirect&entry_point=topnav\\\"]\\n            - button \\\"Sign in\\\" [ref=e260]\\n  - generic \\\"filters\\\" [ref=e274]\\n    - form [ref=e5]\\n      - combobox \\\"Search\\\" [ref=e6] [value=\\\"Austin TX\\\"] [collapsed]\\n        - text \\\"Austin TX\\\"\\n      - button \\\"clear search text button\\\" [ref=e10]\\n      - button \\\"Submit Search\\\" [ref=e13]\\n      - text \\\"No options are currently available.\\\"\\n    - button \\\"For sale\\\" [ref=e18] [collapsed]\\n    - button \\\"Price\\\" [ref=e19] [collapsed]\\n    - button \\\"Filters\\\" [ref=e21] [collapsed]\\n    - button \\\"Save search\\\" [ref=e307]\\n    - button \\\"Switch to map\\\" [ref=e311]\\n      - text \\\"Map\\\"\\n    - button \\\"Sort Properties\\\" [ref=e317]\\n      - text \\\"Sort\\\"\\n  - main [ref=e324]\\n    - heading \\\"Austin TX Real Estate & Homes For Sale\\\" [ref=e328] [level=1]\\n    - heading \\\"5,557 results\\\" [ref=e329] [level=2]\\n    - text \\\"Sorted by\\\"\\n    - text \\\"Homes for You\\\"\\n    - list [ref=e342]\\n      - listitem [ref=e343] [level=1]\\n        - time [ref=e346]\\n        - article \\\"11008 Sierra Ridge Ct, Austin, TX 78739\\\" [ref=e348]\\n          - link \\\"$1,375,000\\\" [ref=e352] [url=\\\"https://www.zillow.com/homedetails/11008-Sierra-Ridge-Ct-Austin-TX-78739/64625418_zpid/\\\"]\\n          - list [ref=e358]\\n            - listitem [ref=e359] [level=2]\\n              - text \\\"5\\\"\\n              - Abbr [ref=e361]\\n                - text \\\"bds\\\"\\n            - listitem [ref=e363] [level=2]\\n              - text \\\"4\\\"\\n              - Abbr [ref=e365]\\n                - text \\\"ba\\\"\\n            - listitem [ref=e367] [level=2]\\n              - text \\\"4,395\\\"\\n              - Abbr [ref=e369]\\n                - text \\\"sqft\\\"\\n          - text \\\"Active\\\"\\n          - link \\\"11008 Sierra Ridge Ct, Austin, TX 78739\\\" [ref=e371] [url=\\\"https://www.zillow.com/homedetails/11008-Sierra-Ridge-Ct-Austin-TX-78739/64625418_zpid/\\\"]\\n          - text \\\"KELLER WILLIAMS REALTY\\\"\\n          - button \\\"Show more\\\" [ref=e375] [collapsed]\\n            - text \\\"More\\\"\\n          - text \\\"Showcase\\\"\\n          - button \\\"Save\\\" [ref=e385]\\n          - button \\\"Previous photo\\\" [ref=e401]\\n          - button \\\"Next photo\\\" [ref=e405]\\n          - group \\\"Slide 1 of 27\\\" [ref=e415]\\n            - link \\\"11008 Sierra Ridge Ct, Austin, TX ",
+   "isError": false
+  }
+ ],
+ "finalText": "The first home listed on the Zillow Austin, TX page is 11008 Sierra Ridge Ct, Austin, TX 78739. Its price is $1,375,000, and the listing is marked Active. The page was sorted by \"Homes for You\".\n\nANSWER: $1,375,000\nBLOCKED: no",
+ "result": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 4,
+  "duration_ms": 13381,
+  "total_cost_usd": 0.1154913,
+  "usage": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 26340,
+   "cache_read_input_tokens": 63813,
+   "output_tokens": 373,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 26340,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 104,
+     "cache_read_input_tokens": 16842,
+     "cache_creation_input_tokens": 23660,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 23660
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ },
+ "images": 0,
+ "score": {
+  "id": "zillow-austin",
+  "group": "protected",
+  "site": "Zillow",
+  "setup": "browz",
+  "success": true,
+  "correct": true,
+  "visited": true,
+  "blocked": false,
+  "blockedSelf": false,
+  "signatures": [],
+  "answer": "$1,375,000",
+  "steps": 3,
+  "turns": 4,
+  "tokens": {
+   "input": 10,
+   "output": 373,
+   "cacheRead": 63813,
+   "cacheCreate": 26340,
+   "total": 90536
+  },
+  "costUsd": 0.1154913,
+  "wallMs": 15014,
+  "timedOut": false,
+  "error": null
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "setup": "playwright",
+ "taskId": "mdn-teapot",
+ "startedAt": "2026-11-02T09:02:31.600Z",
+ "exitCode": 0,
+ "timedOut": false,
+ "wallMs": 19202,
+ "error": null,
+ "init": {
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.316",
+  "tools": 39,
+  "mcp_servers": [
+   {
+    "name": "playwright",
+    "status": "connected",
+    "source": "dynamic"
+   }
+  ]
+ },
+ "calls": [
+  {
+   "id": "[redacted-id]",
+   "name": "ToolSearch",
+   "input": {
+    "query": "select:mcp__playwright__browser_navigate,mcp__playwright__browser_snapshot,mcp__playwright__browser_find",
+    "max_results": 5
+   },
+   "resultText": "\n\n",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__playwright__browser_navigate",
+   "input": {
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
+   },
+   "resultText": "### Ran Playwright code\n```js\nawait page.goto('https://developer.mozilla.org/en-US/docs/Web/HTTP/Status');\n```\n### Page\n- Page URL: https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status\n- Page Title: HTTP response status codes - HTTP | MDN\n### Snapshot\n- [Snapshot](.playwright-mcp/page-2026-11-02T09-02-44-870Z.yml)\n### Events\n- New console entries: .playwright-mcp/console-2026-11-02T09-02-44-338Z.log#L1",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__playwright__browser_find",
+   "input": {
+    "text": "teapot"
+   },
+   "resultText": "### Result\nFound 3 matches for \"teapot\":\n\n- generic [active] [ref=e1]:\n  - generic [ref=e80]:\n    - main [ref=e81]:\n      - generic [ref=e131]:\n        - region [ref=e315]:\n          - generic [ref=e318]:\n            - term [ref=e427]:\n              - link [ref=e428] [cursor=pointer]:\n                - /url: /en-US/docs/Web/HTTP/Reference/Status/418\n                - code [ref=e429]: 418 I'm a teapot\n            - definition [ref=e430]:\n              - paragraph [ref=e431]: The server refuses the attempt to brew coffee with a teapot.\n            - term [ref=e432]:\n              - link [ref=e433] [cursor=pointer]:\n                - /url: /en-US/docs/Web/HTTP/Reference/Status/421\n\n----\n\n- generic [active] [ref=e1]:\n  - generic [ref=e80]:\n    - complementary [ref=e609]:\n      - navigation [ref=e610]:\n        - list [ref=e617]:\n          - listitem [ref=e689]:\n            - group [ref=e690]:\n              - list [ref=e694]:\n                - listitem [ref=e809]:\n                  - link [ref=e810] [cursor=pointer]:\n                    - /url: /en-US/docs/Web/HTTP/Reference/Status/418\n                    - code [ref=e811]: 418 I'm a teapot\n                - listitem [ref=e812]:\n                  - link [ref=e813] [cursor=pointer]:\n                    - /url: /en-US/docs/Web/HTTP/Reference/Status/421",
+   "isError": false
+  }
+ ],
+ "finalText": "MDN's HTTP response status codes page lists \"418 I'm a teapot\".\n\nANSWER: 418\nBLOCKED: no",
+ "result": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 4,
+  "duration_ms": 15154,
+  "total_cost_usd": 0.0212144,
+  "usage": {
+   "input_tokens": 8,
+   "cache_creation_input_tokens": 3383,
+   "cache_read_input_tokens": 46264,
+   "output_tokens": 304,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 3383,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 46,
+     "cache_read_input_tokens": 16560,
+     "cache_creation_input_tokens": 985,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 985
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ },
+ "images": 0,
+ "score": {
+  "id": "mdn-teapot",
+  "group": "open",
+  "site": "MDN",
+  "setup": "playwright",
+  "success": true,
+  "correct": true,
+  "visited": true,
+  "blocked": false,
+  "blockedSelf": false,
+  "signatures": [],
+  "answer": "418",
+  "steps": 3,
+  "turns": 4,
+  "tokens": {
+   "input": 8,
+   "output": 304,
+   "cacheRead": 46264,
+   "cacheCreate": 3383,
+   "total": 49959
+  },
+  "costUsd": 0.0212144,
+  "wallMs": 19202,
+  "timedOut": false,
+  "error": null
+ }
+}

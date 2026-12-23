@@ -1,0 +1,120 @@
+{
+ "setup": "playwright",
+ "taskId": "indeed-jobs",
+ "startedAt": "2026-11-02T09:22:47.528Z",
+ "exitCode": 0,
+ "timedOut": false,
+ "wallMs": 22887,
+ "error": null,
+ "init": {
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.316",
+  "tools": 39,
+  "mcp_servers": [
+   {
+    "name": "playwright",
+    "status": "connected",
+    "source": "dynamic"
+   }
+  ]
+ },
+ "calls": [
+  {
+   "id": "[redacted-id]",
+   "name": "ToolSearch",
+   "input": {
+    "query": "select:mcp__playwright__browser_navigate,mcp__playwright__browser_snapshot,mcp__playwright__browser_type,mcp__playwright__browser_click",
+    "max_results": 10
+   },
+   "resultText": "\n\n\n",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__playwright__browser_navigate",
+   "input": {
+    "url": "https://www.indeed.com/"
+   },
+   "resultText": "### Ran Playwright code\n```js\nawait page.goto('https://www.indeed.com/');\n```\n### Page\n- Page URL: https://www.indeed.com/\n- Page Title: Blocked - Indeed.com\n- HTTP status: 403\n- Console: 1 errors, 0 warnings\n### Snapshot\n- [Snapshot](.playwright-mcp/page-2026-11-02T09-23-04-048Z.yml)\n### Events\n- New console entries: .playwright-mcp/console-2026-11-02T09-23-03-575Z.log#L1",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__playwright__browser_snapshot",
+   "input": {},
+   "resultText": "### Page\n- Page URL: https://www.indeed.com/\n- Page Title: Blocked - Indeed.com\n- HTTP status: 403\n- Console: 1 errors, 0 warnings\n### Snapshot\n```yaml\n- generic [ref=e2]:\n  - navigation [ref=e3]:\n    - generic [ref=e4]:\n      - link \"Indeed Home\" [ref=e5] [cursor=pointer]:\n        - /url: https://www.indeed.com/\n        - img \"Indeed logo\" [ref=e6]\n      - list [ref=e7]:\n        - listitem [ref=e8]:\n          - link \"Find jobs\" [ref=e9] [cursor=pointer]:\n            - /url: https://www.indeed.com/\n        - listitem [ref=e10]:\n          - link \"Company Reviews\" [ref=e11] [cursor=pointer]:\n            - /url: https://www.indeed.com/companies\n        - listitem [ref=e12]:\n          - link \"Find salaries\" [ref=e13] [cursor=pointer]:\n            - /url: https://www.indeed.com/career/salaries\n    - list [ref=e15]:\n      - listitem [ref=e16]:\n        - link \"Upload your resume\" [ref=e17] [cursor=pointer]:\n          - /url: https://www.indeed.com/promo/resume\n      - listitem [ref=e18]:\n        - link \"Sign in\" [ref=e19] [cursor=pointer]:\n          - /url: https://secure.indeed.com/account/login?hl=en&continue=https%3A%2F%2Fwww.indeed.com\n      - listitem [ref=e20]:\n        - link \"Employers / Post Job\" [ref=e21] [cursor=pointer]:\n          - /url: https://www.indeed.com/hire?hl=en&ikw=gnav-header-hire&isid=employerlink\n  - main [ref=e22]:\n    - heading \"Request Blocked\" [level=1] [ref=e23]\n    - paragraph [ref=e24]: \"You have been blocked. If you believe this in error, please go to support.indeed.com and reference the following information: Your Ray ID for this request is [redacted-id] Your current IP for this request is [redacted-ip]\"\n    - link \"Return home →\" [ref=e25] [cursor=pointer]:\n      - /url: https://www.indeed.com/\n      - text: Return home\n      - generic [ref=e26]: →\n    - paragraph [ref=e27]:\n      - link \"Troubleshooting Cloudflare Errors\" [ref=e28] [cursor=pointer]:\n        - /url: https://www.indeed.com/help/job-seekers/articles/33465379855501-cloudflare-errors-basic-troubleshooting?hl=en\n    - paragraph [ref=e29]:\n      - text: Need more help?\n      - link \"Contact us\" [ref=e30] [cursor=pointer]:\n        - /url: https://www.indeed.com/support/contact\n```",
+   "isError": false
+  }
+ ],
+ "finalText": "Indeed blocked me. The homepage returned a 403 \"Request Blocked\" page (Ray ID [redacted-id]), so I couldn't search for jobs or see any listings. I didn't try to get around the block.\n\nANSWER: NONE\nBLOCKED: yes",
+ "result": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 4,
+  "duration_ms": 18026,
+  "total_cost_usd": 0.0253945,
+  "usage": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 3930,
+   "cache_read_input_tokens": 63545,
+   "output_tokens": 330,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 3930,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 95,
+     "cache_read_input_tokens": 17048,
+     "cache_creation_input_tokens": 1044,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1044
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ },
+ "images": 0,
+ "score": {
+  "id": "indeed-jobs",
+  "group": "protected",
+  "site": "Indeed",
+  "setup": "playwright",
+  "success": false,
+  "correct": false,
+  "visited": true,
+  "blocked": true,
+  "blockedSelf": true,
+  "signatures": [
+   "interruption"
+  ],
+  "answer": null,
+  "steps": 3,
+  "turns": 4,
+  "tokens": {
+   "input": 10,
+   "output": 330,
+   "cacheRead": 63545,
+   "cacheCreate": 3930,
+   "total": 67815
+  },
+  "costUsd": 0.0253945,
+  "wallMs": 22887,
+  "timedOut": false,
+  "error": null
+ }
+}

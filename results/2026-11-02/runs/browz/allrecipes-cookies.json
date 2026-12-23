@@ -1,0 +1,121 @@
+{
+ "setup": "browz",
+ "taskId": "allrecipes-cookies",
+ "startedAt": "2026-11-02T09:27:39.956Z",
+ "exitCode": 0,
+ "timedOut": false,
+ "wallMs": 21014,
+ "error": null,
+ "init": {
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.316",
+  "tools": 50,
+  "mcp_servers": [
+   {
+    "name": "browz",
+    "status": "connected",
+    "source": "dynamic"
+   }
+  ]
+ },
+ "calls": [
+  {
+   "id": "[redacted-id]",
+   "name": "ToolSearch",
+   "input": {
+    "query": "select:mcp__browz__browz_navigate,mcp__browz__browz_snapshot",
+    "max_results": 5
+   },
+   "resultText": "\n",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__browz__browz_navigate",
+   "input": {
+    "id": "[redacted-profile-id]",
+    "url": "https://www.allrecipes.com/search?q=chocolate+chip+cookies"
+   },
+   "resultText": "{\"frameId\":\"[redacted-id]\",\"loaded\":true,\"url\":\"https://www.allrecipes.com/search?q=chocolate+chip+cookies\"}",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__browz__browz_snapshot",
+   "input": {
+    "id": "[redacted-profile-id]"
+   },
+   "resultText": "{\"snapshot\":\"- document \\\"[chocolate chip cookies] Results from Allrecipes\\\" [ref=e1]\\n  - image [ref=e16]\\n  - banner [ref=e17]\\n    - link \\\"SKIP TO CONTENT\\\" [ref=e18] [url=\\\"https://www.allrecipes.com/search?q=chocolate+chip+cookies#main\\\"]\\n    - button \\\"Main menu for Allrecipes\\\" [ref=e20]\\n      - image [ref=e21]\\n    - link \\\"Visit Allrecipes' homepage\\\" [ref=e22] [url=\\\"https://www.allrecipes.com/\\\"]\\n      - text \\\"Allrecipes\\\"\\n      - image [ref=e25]\\n    - list [ref=e27]\\n      - listitem [ref=e28] [level=1]\\n        - button \\\"Search\\\" [ref=e29]\\n          - image [ref=e30]\\n      - listitem [ref=e31] [level=1]\\n        - link \\\"Get the MyRecipes app\\\" [ref=e32] [url=\\\"https://www.myrecipes.com/?regSource=vm7pic&utm_source=alrcom&utm_campaign=nav&utm_medium=onsite&utm_content=082426&campaign_name=MYR_GLBE_APP_NAV_ALR_EVRGR&adset_name=SITEV_XXXX_XX_COUSA_XXXXX_XX&ad_name=MYRNAVBR_XX_MOD_DSG_FEATR_20260824\\\"]\\n  - main [ref=e35]\\n    - heading \\\"Search Results For\\\" [ref=e38] [level=1]\\n    - search [ref=e10]\\n      - button \\\"Clear search\\\" [ref=e40]\\n        - image [ref=e41]\\n      - text \\\"Search the site\\\"\\n      - textbox \\\"Search the site\\\" [ref=e9] [value=\\\"chocolate chip cookies\\\"]\\n    - link \\\"a close up view of a pile of best ever chocolate chip cookies with one broken in half Save Recipe CHOCOLATE CHIP COOKIE RECIPES Best Chocolate Chip Cookies 19,332 Ratings\\\" [ref=e46] [url=\\\"https://www.allrecipes.com/recipe/10813/best-chocolate-chip-cookies/\\\"]\\n      - image \\\"a close up view of a pile of best ever chocolate chip cookies with one broken in half\\\" [ref=e48]\\n      - button \\\"Save Recipe\\\" [ref=e49]\\n        - image [ref=e50]\\n      - text \\\"CHOCOLATE CHIP COOKIE RECIPES\\\"\\n      - text \\\"Best Chocolate Chip Cookies\\\"\\n      - image [ref=e52]\\n      - image [ref=e53]\\n      - image [ref=e54]\\n      - image [ref=e55]\\n      - image [ref=e56]\\n      - text \\\"19,332\\\"\\n      - text \\\"Ratings\\\"\\n    - link \\\"a plate full of chocolate chocolate chip cookies Save Recipe DOUBLE CHOCOLATE Chocolate Chocolate Chip Cookies 4,273 Ratings\\\" [ref=e59] [url=\\\"https://www.allrecipes.com/recipe/9827/chocolate-chocolate-chip-cookies-i/\\\"]\\n      - image \\\"a plate full of chocolate chocolate chip cookies\\\" [ref=e61]\\n      - button \\\"Save Recipe\\\" [ref=e62]\\n        - image [ref=e63]\\n      - text \\\"DOUBLE CHOCOLATE\\\"\\n      - text \\\"Chocolate Chocolate Chip Cookies\\\"\\n      - image [ref=e65]\\n      - image [ref=e66]\\n      - image [ref=e67]\\n      - image [ref=e68]\\n      - image [ref=e69]\\n      - text \\\"4,273\\\"\\n      - text \\\"Ratings\\\"\\n    - link \\\"Platter with Spumoni Chocolate Chip Cookies next to a patterned green linen Save Recipe ITALY Spumoni Chocolate Chip Cookies 106 Ratings\\\" [ref=e72] [url=\\\"https://www.allrecipes.com/recipe/143467/spumoni-chocolate-chip-cookies/\\\"]\\n      - image \\\"Platter with Spumoni Chocolate Chip Cookies next to a patterned green linen\\\" [ref=e1778]\\n      - button \\\"Save Recipe\\\" [ref=e76]\\n        - image [ref=e77]\\n      - text \\\"ITALY\\\"\\n      - text \\\"Spumoni Chocolate Chip Cookies\\\"\\n      - image [ref=e79]\\n      - image [ref=e80]\\n      - image [ref=e81]\\n      - image [ref=e82]\\n      - image [ref=e83]\\n      - text \\\"106\\\"\\n      - text \\\"Ratings\\\"\\n    - link \\\"a super close up view looking at several chocolate chip cookies Save Recipe DROP COOKIE RECIPES Absolutely the Best Chocolate Chip Cookies 1,547 Ratings\\\" [ref=e86] [url=\\\"https://www.allrecipes.com/recipe/17209/absolutely-the-best-chocolate-chip-cookies/\\\"]\\n      - image \\\"a super close up view looking at several chocolate chip cookies\\\" [ref=e1818]\\n      - button \\\"Save Recipe\\\" [ref=e90]\\n        - image [ref=e91]\\n      - text \\\"DROP COOKIE RECIPES\\\"\\n      - text \\\"Absolutely the Best Chocolate Chip Cookies\\\"\\n      - image [ref=e93]\\n      - image [ref=e94]\\n      - image [ref=e95]\\n      - image [ref=e96]\\n      - image [ref=e97]\\n      - text \\\"1,547\\\"\\n      - text \\\"Ratings\\\"\\n    - link \\\"A plate of",
+   "isError": false
+  }
+ ],
+ "finalText": "The first result on the Allrecipes search results page for \"chocolate chip cookies\" is \"Best Chocolate Chip Cookies\". It has 19,332 ratings. I loaded the results page directly by its search URL (`/search?q=chocolate+chip+cookies`) instead of typing into the search box. No block page, CAPTCHA or bot check appeared.\n\nANSWER: Best Chocolate Chip Cookies\nBLOCKED: no",
+ "result": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 4,
+  "duration_ms": 19797,
+  "total_cost_usd": 0.0710561,
+  "usage": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 15075,
+   "cache_read_input_tokens": 63861,
+   "output_tokens": 435,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 15075,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 149,
+     "cache_read_input_tokens": 16876,
+     "cache_creation_input_tokens": 12361,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 12361
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ },
+ "images": 0,
+ "score": {
+  "id": "allrecipes-cookies",
+  "group": "protected",
+  "site": "Allrecipes",
+  "setup": "browz",
+  "success": true,
+  "correct": true,
+  "visited": true,
+  "blocked": false,
+  "blockedSelf": false,
+  "signatures": [],
+  "answer": "Best Chocolate Chip Cookies",
+  "steps": 3,
+  "turns": 4,
+  "tokens": {
+   "input": 10,
+   "output": 435,
+   "cacheRead": 63861,
+   "cacheCreate": 15075,
+   "total": 79381
+  },
+  "costUsd": 0.0710561,
+  "wallMs": 21014,
+  "timedOut": false,
+  "error": null
+ }
+}

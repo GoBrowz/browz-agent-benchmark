@@ -1,0 +1,140 @@
+{
+ "setup": "browz",
+ "taskId": "coursera-ml",
+ "startedAt": "2026-11-02T09:11:13.456Z",
+ "exitCode": 0,
+ "timedOut": false,
+ "wallMs": 18434,
+ "error": null,
+ "init": {
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.316",
+  "tools": 50,
+  "mcp_servers": [
+   {
+    "name": "browz",
+    "status": "connected",
+    "source": "dynamic"
+   }
+  ]
+ },
+ "calls": [
+  {
+   "id": "[redacted-id]",
+   "name": "ToolSearch",
+   "input": {
+    "query": "select:mcp__browz__browz_navigate,mcp__browz__browz_snapshot,mcp__browz__browz_act,mcp__browz__browz_wait",
+    "max_results": 10
+   },
+   "resultText": "\n\n\n",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__browz__browz_navigate",
+   "input": {
+    "id": "[redacted-profile-id]",
+    "url": "https://www.coursera.org/search?query=Machine%20Learning%20Specialization"
+   },
+   "resultText": "{\"frameId\":\"[redacted-id]\",\"loaded\":true,\"url\":\"https://www.coursera.org/search?query=Machine%20Learning%20Specialization\"}",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__browz__browz_snapshot",
+   "input": {
+    "id": "[redacted-profile-id]"
+   },
+   "resultText": "{\"snapshot\":\"- document \\\"Coursera | Online Courses From Top Universities. Join for Free\\\" [ref=e1]\\n  - link \\\"Skip to main content\\\" [ref=e33] [url=\\\"https://www.coursera.org/search?query=Machine%20Learning%20Specialization#main\\\"]\\n  - navigation [ref=e35]\\n    - navigation [ref=e36]\\n      - button \\\"Open Navigation Menu\\\" [ref=e37]\\n    - link \\\"Coursera\\\" [ref=e39] [url=\\\"https://www.coursera.org/\\\"]\\n      - image \\\"Coursera\\\" [ref=e40]\\n    - button \\\"Join for Free\\\" [ref=e41]\\n  - main [ref=e43]\\n    - search [ref=e24]\\n      - combobox \\\"Search catalog\\\" [ref=e25] [value=\\\"Machine Learning Specialization\\\"] [collapsed]\\n        - text \\\"Machine Learning Specialization\\\"\\n      - button \\\"Clear search\\\" [ref=e46]\\n      - button \\\"Search\\\" [ref=e48]\\n    - region \\\"Search Results Frame\\\" [ref=e10]\\n      - heading \\\"Results for \\\\\\\"Machine Learning Specialization\\\\\\\"\\\" [ref=e52] [level=2]\\n      - button \\\"Filter & Sort\\\" [ref=e54]\\n      - button \\\"Topic\\\" [ref=e57]\\n      - button \\\"Duration\\\" [ref=e60]\\n      - button \\\"Learning Product\\\" [ref=e31]\\n      - button \\\"Language\\\" [ref=e65]\\n      - button \\\"Level\\\" [ref=e68]\\n      - button \\\"Core Machine Learning Concepts and Methods\\\" [ref=e71]\\n      - button \\\"Machine Learning Tools and Libraries\\\" [ref=e75]\\n      - region \\\"Search Results\\\" [ref=e14]\\n        - list [ref=e79]\\n          - listitem [ref=e80] [level=1]\\n            - paragraph [ref=e84]\\n              - text \\\"Multiple educators\\\"\\n            - link \\\"Machine Learning, offered by DeepLearning.AI, Stanford Online, SPECIALIZATION\\\" [ref=e86] [url=\\\"https://www.coursera.org/specializations/machine-learning-introduction\\\"]\\n              - heading \\\"Machine Learning\\\" [ref=e87] [level=3]\\n            - paragraph [ref=e90]\\n              - text \\\"Skills you'll gain\\\"\\n              - text \\\":\\\"\\n              - text \\\"Unsupervised Learning, Supervised Learning, Artificial Intelligence and Machine Learning (AI/ML), Model Training, Applied Machine Learning, Machine Learning Algorithms, Transfer Learning, Machine Lear [page text cut: 102 characters]\"\\n            - text \\\"4.9 stars, 39K reviews, Beginner, Specialization, 1 - 3 Months\\\"\\n            - text \\\"Status: Top AI program\\\"\\n          - listitem [ref=e100] [level=1]\\n            - paragraph [ref=e103]\\n              - text \\\"University of Washington\\\"\\n            - link \\\"Machine Learning, offered by University of Washington, SPECIALIZATION\\\" [ref=e105] [url=\\\"https://www.coursera.org/specializations/machine-learning\\\"]\\n              - heading \\\"Machine Learning\\\" [ref=e106] [level=3]\\n            - paragraph [ref=e109]\\n              - text \\\"Skills you'll gain\\\"\\n              - text \\\":\\\"\\n              - text \\\"Model Evaluation, Classification Algorithms, Regression Analysis, Applied Machine Learning, Machine Learning Methods, Machine Learning, Image Analysis, Machine Learning Algorithms, Unsupervised Learni [page text cut: 102 characters]\"\\n            - text \\\"4.6 stars, 16K reviews, Intermediate, Specialization, 3 - 6 Months\\\"\\n          - listitem [ref=e116] [level=1]\\n            - paragraph [ref=e119]\\n              - text \\\"Imperial College London\\\"\\n            - link \\\"Mathematics for Machine Learning, offered by Imperial College London, SPECIALIZATION\\\" [ref=e121] [url=\\\"https://www.coursera.org/specializations/mathematics-machine-learning\\\"]\\n              - heading \\\"Mathematics for Machine Learning\\\" [ref=e122] [level=3]\\n            - paragraph [ref=e125]\\n              - text \\\"Skills you'll gain\\\"\\n              - text \\\":\\\"\\n              - text \\\"Dimensionality Reduction, Linear Algebra, Regression Analysis, NumPy, Calculus, Applied Mathematics, Descriptive Statistics, Model Optimization, Statistics, Geometry, Artificial Neural Networks, Data Science, Data Manipulation, Python Programm",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__browz__browz_navigate",
+   "input": {
+    "id": "[redacted-profile-id]",
+    "url": "https://www.coursera.org/specializations/machine-learning-introduction"
+   },
+   "resultText": "{\"frameId\":\"[redacted-id]\",\"loaded\":true,\"url\":\"https://www.coursera.org/specializations/machine-learning-introduction\"}",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__browz__browz_snapshot",
+   "input": {
+    "id": "[redacted-profile-id]"
+   },
+   "resultText": "{\"snapshot\":\"- document \\\"Machine Learning | Coursera\\\" [ref=e1551]\\n  - navigation [ref=e1572]\\n    - navigation [ref=e1573]\\n      - button \\\"Open Navigation Menu\\\" [ref=e1574]\\n    - link \\\"Coursera\\\" [ref=e1576] [url=\\\"https://www.coursera.org/\\\"]\\n      - image \\\"Coursera\\\" [ref=e1577]\\n    - button \\\"Search\\\" [ref=e1578]\\n    - button \\\"Join for Free\\\" [ref=e1582]\\n  - main [ref=e1584]\\n    - navigation \\\"Breadcrumbs\\\" [ref=e1586]\\n      - list [ref=e1587]\\n        - listitem [ref=e1588] [level=1]\\n          - link \\\"Home\\\" [ref=e1589] [url=\\\"https://www.coursera.org/\\\"]\\n        - listitem [ref=e1591] [level=1]\\n          - link \\\"Categories\\\" [ref=e1593] [url=\\\"https://www.coursera.org/browse\\\"]\\n        - listitem [ref=e1595] [level=1]\\n          - link \\\"Data Science\\\" [ref=e1597] [url=\\\"https://www.coursera.org/browse/data-science\\\"]\\n        - listitem [ref=e1599] [level=1]\\n          - link \\\"Machine Learning\\\" [ref=e1601] [url=\\\"https://www.coursera.org/browse/data-science/machine-learning\\\"]\\n    - image \\\"Stanford Online\\\" [ref=e1604]\\n    - image \\\"DeepLearning.AI\\\" [ref=e1605]\\n    - heading \\\"Machine Learning Specialization\\\" [ref=e1606] [level=1]\\n    - paragraph [ref=e1608]\\n      - text \\\"#BreakIntoAI with Machine Learning Specialization.\\\"\\n    - paragraph [ref=e1610]\\n      - text \\\"Master fundamental AI concepts and develop practical machine learning skills in the beginner-friendly, 3-course program by AI visionary Andrew Ng\\\"\\n    - image \\\"Andrew Ng\\\" [ref=e1612]\\n    - image \\\"Eddy Shyu\\\" [ref=e1613]\\n    - image \\\"Geoff Ladwig\\\" [ref=e1614]\\n    - paragraph [ref=e1615]\\n      - text \\\"Instructors:\\\"\\n      - link \\\"Andrew Ng\\\" [ref=e1617] [url=\\\"https://www.coursera.org/instructor/andrewng\\\"]\\n      - button \\\"+3 more\\\" [ref=e1619]\\n    - text \\\"Top Instructor\\\"\\n    - text \\\"Top AI program\\\"\\n    - form [ref=e1561]\\n      - button \\\"Enroll for free Starts Nov 2\\\" [ref=e1623]\\n        - text \\\"Enroll for free\\\"\\n        - text \\\"Starts Nov 2\\\"\\n    - paragraph [ref=e1626]\\n      - strong [ref=e2934]\\n        - text \\\"855,915\\\"\\n      - text \\\"already enrolled\\\"\\n    - button \\\"Ask Coursera: is this specialization right for me?\\\" [ref=e1629]\\n      - text \\\"Is this right for me?\\\"\\n    - link \\\"3 course series\\\" [ref=e1632] [url=\\\"https://www.coursera.org/specializations/machine-learning-introduction#courses\\\"]\\n    - text \\\"Get in-depth knowledge of a subject\\\"\\n    - link \\\"4.9 stars. View learner reviews\\\" [ref=e1635] [url=\\\"https://www.coursera.org/specializations/machine-learning-introduction#reviews\\\"]\\n    - paragraph [ref=e1638]\\n      - text \\\"from 39,448 reviews of courses in this program\\\"\\n    - text \\\"Beginner level\\\"\\n    - text \\\"Recommended experience\\\"\\n    - button \\\"Information about difficulty level pre-requisites.\\\" [ref=e1643]\\n    - text \\\"Flexible schedule\\\"\\n    - text \\\"2 months at 10 hours a week\\\"\\n    - text \\\"Learn at your own pace\\\"\\n    - heading \\\"What you'll learn\\\" [ref=e1648] [level=2]\\n    - list [ref=e1650]\\n      - listitem [ref=e1651] [level=1]\\n        - paragraph [ref=e1653]\\n          - text \\\"Build ML models with NumPy & scikit-learn, build & train supervised models for prediction & binary classification tasks (linear, logistic regression)\\\"\\n      - listitem [ref=e1655] [level=1]\\n        - paragraph [ref=e1657]\\n          - text \\\"Build & train a neural network with TensorFlow to perform multi-class classification, & build & use decision trees & tree ensemble methods\\\"\\n      - listitem [ref=e1659] [level=1]\\n        - paragraph [ref=e1661]\\n          - text \\\"Apply best practices for ML development & use unsupervised learning techniques for unsupervised learning including clustering & anomaly detection\\\"\\n      - listitem [ref=e1663] [level=1]\\n        - paragraph [ref=e1665]\\n          - text \\\"Build recommender systems with a collaborative filtering approach & a content-based deep learning method & build a deep reinforcement learning model\\\"\\n    - he",
+   "isError": false
+  }
+ ],
+ "finalText": "The lead instructor of the Machine Learning Specialization on Coursera is Andrew Ng. The specialization page (offered by Stanford Online and DeepLearning.AI) lists him first among 4 instructors and labels him \"Top Instructor\". It also says the program is \"taught by Andrew Ng\".\n\nANSWER: Andrew Ng\nBLOCKED: no",
+ "result": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 6,
+  "duration_ms": 17133,
+  "total_cost_usd": 0.1007743,
+  "usage": {
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 21371,
+   "cache_read_input_tokens": 90563,
+   "output_tokens": 621,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 21371,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 124,
+     "cache_read_input_tokens": 24893,
+     "cache_creation_input_tokens": 10640,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 10640
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ },
+ "images": 0,
+ "score": {
+  "id": "coursera-ml",
+  "group": "open",
+  "site": "Coursera",
+  "setup": "browz",
+  "success": true,
+  "correct": true,
+  "visited": true,
+  "blocked": false,
+  "blockedSelf": false,
+  "signatures": [],
+  "answer": "Andrew Ng",
+  "steps": 5,
+  "turns": 6,
+  "tokens": {
+   "input": 12,
+   "output": 621,
+   "cacheRead": 90563,
+   "cacheCreate": 21371,
+   "total": 112567
+  },
+  "costUsd": 0.1007743,
+  "wallMs": 18434,
+  "timedOut": false,
+  "error": null
+ }
+}

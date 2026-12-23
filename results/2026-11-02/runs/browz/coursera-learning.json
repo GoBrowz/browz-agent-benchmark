@@ -1,0 +1,121 @@
+{
+ "setup": "browz",
+ "taskId": "coursera-learning",
+ "startedAt": "2026-11-02T09:11:37.699Z",
+ "exitCode": 0,
+ "timedOut": false,
+ "wallMs": 20927,
+ "error": null,
+ "init": {
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.316",
+  "tools": 50,
+  "mcp_servers": [
+   {
+    "name": "browz",
+    "status": "connected",
+    "source": "dynamic"
+   }
+  ]
+ },
+ "calls": [
+  {
+   "id": "[redacted-id]",
+   "name": "ToolSearch",
+   "input": {
+    "query": "select:mcp__browz__browz_navigate,mcp__browz__browz_snapshot,mcp__browz__browz_act",
+    "max_results": 5
+   },
+   "resultText": "\n\n",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__browz__browz_navigate",
+   "input": {
+    "id": "[redacted-profile-id]",
+    "url": "https://www.coursera.org/search?query=Learning%20How%20to%20Learn"
+   },
+   "resultText": "{\"frameId\":\"[redacted-id]\",\"loaded\":true,\"url\":\"https://www.coursera.org/search?query=Learning%20How%20to%20Learn\"}",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__browz__browz_snapshot",
+   "input": {
+    "id": "[redacted-profile-id]"
+   },
+   "resultText": "{\"snapshot\":\"- document \\\"Coursera | Online Courses From Top Universities. Join for Free\\\" [ref=e1]\\n  - link \\\"Skip to main content\\\" [ref=e34] [url=\\\"https://www.coursera.org/search?query=Learning%20How%20to%20Learn#main\\\"]\\n  - navigation [ref=e36]\\n    - navigation [ref=e37]\\n      - button \\\"Open Navigation Menu\\\" [ref=e38]\\n    - link \\\"Coursera\\\" [ref=e40] [url=\\\"https://www.coursera.org/\\\"]\\n      - image \\\"Coursera\\\" [ref=e41]\\n    - button \\\"Join for Free\\\" [ref=e42]\\n  - main [ref=e44]\\n    - search [ref=e25]\\n      - combobox \\\"Search catalog\\\" [ref=e26] [value=\\\"Learning How to Learn\\\"] [collapsed]\\n        - text \\\"Learning How to Learn\\\"\\n      - button \\\"Clear search\\\" [ref=e47]\\n      - button \\\"Search\\\" [ref=e49]\\n    - region \\\"Search Results Frame\\\" [ref=e9]\\n      - text \\\"More to explore:\\\"\\n      - button \\\"barbara oakley learning how to learn\\\" [ref=e55]\\n      - button \\\"learning how to learn: powerful mental tools to help you master tough subjects lifelong learning\\\" [ref=e57]\\n      - button \\\"《learning how to learn》\\\" [ref=e59]\\n      - button \\\"learning how to learn (deep teaching solutions)\\\" [ref=e61]\\n      - button \\\"how to learn a language\\\" [ref=e63]\\n      - button \\\"how to learn anything\\\" [ref=e65]\\n      - button \\\"learning how to learn: powerful\\\" [ref=e67]\\n      - button \\\"learning how to learn in personal development\\\" [ref=e69]\\n      - button \\\"learning how to learn time management\\\" [ref=e71]\\n      - button \\\"learning how to use ai\\\" [ref=e73]\\n      - heading \\\"Results for \\\\\\\"Learning How to Learn\\\\\\\"\\\" [ref=e75] [level=2]\\n      - button \\\"Filter & Sort\\\" [ref=e77]\\n      - button \\\"Topic\\\" [ref=e80]\\n      - button \\\"Duration\\\" [ref=e83]\\n      - button \\\"Learning Product\\\" [ref=e86]\\n      - button \\\"Language\\\" [ref=e89]\\n      - button \\\"Level\\\" [ref=e92]\\n      - button \\\"Core Learning Strategies and Theories\\\" [ref=e95]\\n      - button \\\"Teaching and Instructional Design\\\" [ref=e99]\\n      - region \\\"Search Results\\\" [ref=e13]\\n        - list [ref=e103]\\n          - listitem [ref=e104] [level=1]\\n            - paragraph [ref=e107]\\n              - text \\\"Deep Teaching Solutions\\\"\\n            - link \\\"Learning How to Learn: Powerful mental tools to help you master tough subjects, offered by Deep Teaching Solutions, COURSE\\\" [ref=e109] [url=\\\"https://www.coursera.org/learn/learning-how-to-learn\\\"]\\n              - heading \\\"Learning How to Learn: Powerful mental tools to help you master tough subjects\\\" [ref=e110] [level=3]\\n            - paragraph [ref=e112]\\n              - text \\\"Skills you'll gain\\\"\\n              - text \\\":\\\"\\n              - text \\\"Learning Strategies, Lifelong Learning, Time Management, Learning Theory, Creativity, Adaptability\\\"\\n            - text \\\"4.8 stars, 93K reviews, Beginner, Course, 1 - 4 Weeks\\\"\\n          - listitem [ref=e119] [level=1]\\n            - paragraph [ref=e122]\\n              - text \\\"Arizona State University\\\"\\n            - link \\\"Learning How To Learn for Youth, offered by Arizona State University, COURSE\\\" [ref=e124] [url=\\\"https://www.coursera.org/learn/learning-how-to-learn-youth\\\"]\\n              - heading \\\"Learning How To Learn for Youth\\\" [ref=e125] [level=3]\\n            - paragraph [ref=e127]\\n              - text \\\"Skills you'll gain\\\"\\n              - text \\\":\\\"\\n              - text \\\"Learning Strategies, Productivity, Human Learning, Creative Thinking, Time Management, Stress Management\\\"\\n            - text \\\"4.8 stars, 3K reviews, Beginner, Course, 1 - 4 Weeks\\\"\\n          - listitem [ref=e134] [level=1]\\n            - paragraph [ref=e137]\\n              - text \\\"Macquarie University\\\"\\n            - link \\\"The Science of Learning: How Learning Works, offered by Macquarie University, COURSE\\\" [ref=e139] [url=\\\"https://www.coursera.org/learn/the-science-of-learning-how-learning-works-mqfoa\\\"]\\n              - heading \\\"The Science of Learning: How Learning Works\\\" [ref=e140] [level=3]\\n            - paragraph [",
+   "isError": false
+  }
+ ],
+ "finalText": "On Coursera, the course \"Learning How to Learn: Powerful mental tools to help you master tough subjects\" is offered by Deep Teaching Solutions. I got this from the search results page, where the listing says \"offered by Deep Teaching Solutions\". I didn't open the course page itself.\n\nCoursera also lists a separate course, \"Learning How To Learn for Youth\", offered by Arizona State University. That one is a different course.\n\nANSWER: Deep Teaching Solutions\nBLOCKED: no",
+ "result": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 4,
+  "duration_ms": 18802,
+  "total_cost_usd": 0.0493393,
+  "usage": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 9550,
+   "cache_read_input_tokens": 64893,
+   "output_tokens": 463,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 9550,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 166,
+     "cache_read_input_tokens": 17395,
+     "cache_creation_input_tokens": 6317,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 6317
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ },
+ "images": 0,
+ "score": {
+  "id": "coursera-learning",
+  "group": "open",
+  "site": "Coursera",
+  "setup": "browz",
+  "success": true,
+  "correct": true,
+  "visited": true,
+  "blocked": false,
+  "blockedSelf": false,
+  "signatures": [],
+  "answer": "Deep Teaching Solutions",
+  "steps": 3,
+  "turns": 4,
+  "tokens": {
+   "input": 10,
+   "output": 463,
+   "cacheRead": 64893,
+   "cacheCreate": 9550,
+   "total": 74916
+  },
+  "costUsd": 0.0493393,
+  "wallMs": 20927,
+  "timedOut": false,
+  "error": null
+ }
+}

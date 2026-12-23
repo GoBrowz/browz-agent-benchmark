@@ -1,0 +1,121 @@
+{
+ "setup": "browz",
+ "taskId": "hf-llama-org",
+ "startedAt": "2026-11-02T09:12:37.951Z",
+ "exitCode": 0,
+ "timedOut": false,
+ "wallMs": 34357,
+ "error": null,
+ "init": {
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.316",
+  "tools": 50,
+  "mcp_servers": [
+   {
+    "name": "browz",
+    "status": "connected",
+    "source": "dynamic"
+   }
+  ]
+ },
+ "calls": [
+  {
+   "id": "[redacted-id]",
+   "name": "ToolSearch",
+   "input": {
+    "query": "select:mcp__browz__browz_navigate,mcp__browz__browz_snapshot",
+    "max_results": 5
+   },
+   "resultText": "\n",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__browz__browz_navigate",
+   "input": {
+    "id": "[redacted-profile-id]",
+    "url": "https://huggingface.co/models?search=Llama-3.1-8B"
+   },
+   "resultText": "{\"frameId\":\"[redacted-id]\",\"loaded\":true,\"url\":\"https://huggingface.co/models?search=Llama-3.1-8B\"}",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__browz__browz_snapshot",
+   "input": {
+    "id": "[redacted-profile-id]"
+   },
+   "resultText": "{\"snapshot\":\"- document \\\"Models – Hugging Face\\\" [ref=e1]\\n  - banner [ref=e19]\\n    - link \\\"Hugging Face's logo Hugging Face\\\" [ref=e20] [url=\\\"https://huggingface.co/\\\"]\\n      - image \\\"Hugging Face's logo\\\" [ref=e21]\\n      - text \\\"Hugging Face\\\"\\n    - textbox \\\"Search models, datasets, users...\\\" [ref=e15]\\n    - button [ref=e26]\\n  - main [ref=e28]\\n    - heading \\\"Models\\\" [ref=e30] [level=1]\\n    - text \\\"26,049\\\"\\n    - searchbox \\\"Filter by name\\\" [ref=e16] [value=\\\"Llama-3.1-8B\\\"]\\n    - LabelText \\\"Hide quantizations, finetunes, adapters and merges\\\" [ref=e1902]\\n      - switch \\\"switch\\\" [ref=e36]\\n      - text \\\"Base only\\\"\\n    - button \\\"Inference\\\" [ref=e38]\\n    - button \\\"Add filters\\\" [ref=e41]\\n    - button \\\"Sort: Trending\\\" [ref=e44] [collapsed]\\n    - article [ref=e47]\\n      - link \\\"Text Generation • 8B • Updated Sep 26, 2024 • 4.46M • • 8.74k\\\" [ref=e48] [url=\\\"https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct\\\"]\\n        - sectionheader [ref=e49]\\n          - heading \\\"meta-llama/Llama-3.1-8B-Instruct\\\" [ref=e51] [level=4]\\n        - text \\\"Text Generation\\\"\\n        - text \\\"•\\\"\\n        - text \\\"8B\\\"\\n        - text \\\"•\\\"\\n        - text \\\"Updated\\\"\\n        - time [ref=e1930]\\n          - text \\\"Sep 26, 2024\\\"\\n        - text \\\"•\\\"\\n        - text \\\"4.46M\\\"\\n        - text \\\"•\\\"\\n        - text \\\"•\\\"\\n        - text \\\"8.74k\\\"\\n    - article [ref=e69]\\n      - link \\\"Text Generation • 8B • Updated Oct 17, 2024 • 551k • • 2.74k\\\" [ref=e70] [url=\\\"https://huggingface.co/meta-llama/Llama-3.1-8B\\\"]\\n        - sectionheader [ref=e71]\\n          - heading \\\"meta-llama/Llama-3.1-8B\\\" [ref=e73] [level=4]\\n        - text \\\"Text Generation\\\"\\n        - text \\\"•\\\"\\n        - text \\\"8B\\\"\\n        - text \\\"•\\\"\\n        - text \\\"Updated\\\"\\n        - time [ref=e1949]\\n          - text \\\"Oct 17, 2024\\\"\\n        - text \\\"•\\\"\\n        - text \\\"551k\\\"\\n        - text \\\"•\\\"\\n        - text \\\"•\\\"\\n        - text \\\"2.74k\\\"\\n    - article [ref=e91]\\n      - link \\\"Text Generation • 8B • Updated Sep 8, 2024 • 437k • • 542\\\" [ref=e92] [url=\\\"https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B\\\"]\\n        - sectionheader [ref=e93]\\n          - heading \\\"NousResearch/Hermes-3-Llama-3.1-8B\\\" [ref=e95] [level=4]\\n        - text \\\"Text Generation\\\"\\n        - text \\\"•\\\"\\n        - text \\\"8B\\\"\\n        - text \\\"•\\\"\\n        - text \\\"Updated\\\"\\n        - time [ref=e1968]\\n          - text \\\"Sep 8, 2024\\\"\\n        - text \\\"•\\\"\\n        - text \\\"437k\\\"\\n        - text \\\"•\\\"\\n        - text \\\"•\\\"\\n        - text \\\"542\\\"\\n    - article [ref=e113]\\n      - link \\\"Text Generation • Updated Sep 11 • 75 • 7\\\" [ref=e114] [url=\\\"https://huggingface.co/yuyangGong/LocalAlign_llama3.1_8B\\\"]\\n        - sectionheader [ref=e115]\\n          - heading \\\"yuyangGong/LocalAlign_llama3.1_8B\\\" [ref=e117] [level=4]\\n        - text \\\"Text Generation\\\"\\n        - text \\\"•\\\"\\n        - text \\\"Updated\\\"\\n        - time [ref=e1984]\\n          - text \\\"Sep 11\\\"\\n        - text \\\"•\\\"\\n        - text \\\"75\\\"\\n        - text \\\"•\\\"\\n        - text \\\"7\\\"\\n    - article [ref=e130]\\n      - link \\\"8B • Updated Apr 15, 2025 • 3.21k • 414\\\" [ref=e131] [url=\\\"https://huggingface.co/dphn/[redacted-name]3.0-Llama3.1-8B\\\"]\\n        - sectionheader [ref=e132]\\n          - heading \\\"dphn/[redacted-name]3.0-Llama3.1-8B\\\" [ref=e134] [level=4]\\n        - text \\\"8B\\\"\\n        - text \\\"•\\\"\\n        - text \\\"Updated\\\"\\n        - time [ref=e1996]\\n          - text \\\"Apr 15, 2025\\\"\\n        - text \\\"•\\\"\\n        - text \\\"3.21k\\\"\\n        - text \\\"•\\\"\\n        - text \\\"414\\\"\\n    - article [ref=e147]\\n      - link \\\"8B • Updated Jan 6, 2025 • 48.5k • 249\\\" [ref=e148] [url=\\\"https://huggingface.co/dphn/[redacted-name]3.0-Llama3.1-8B-GGUF\\\"]\\n        - sectionheader [ref=e149]\\n          - heading \\\"dphn/[redacted-name]3.0-Llama3.1-8B-GGUF\\\" [ref=e151] [level=4]\\n        - text \\\"8B\\\"\\n        - text \\\"•\\\"\\n        - text \\\"Updated\\\"\\n        - time [ref=e2008]\\n          - text \\\"Jan 6, 2025\\\"\\n    ",
+   "isError": false
+  }
+ ],
+ "finalText": "The search results list the model \"meta-llama/Llama-3.1-8B\" (URL https://huggingface.co/meta-llama/Llama-3.1-8B). The organisation prefix in the model name is meta-llama.\n\nANSWER: meta-llama\nBLOCKED: no",
+ "result": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 4,
+  "duration_ms": 13334,
+  "total_cost_usd": 0.0657533,
+  "usage": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 13896,
+   "cache_read_input_tokens": 63893,
+   "output_tokens": 376,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 13896,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 94,
+     "cache_read_input_tokens": 16884,
+     "cache_creation_input_tokens": 11174,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 11174
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ },
+ "images": 0,
+ "score": {
+  "id": "hf-llama-org",
+  "group": "open",
+  "site": "Hugging Face",
+  "setup": "browz",
+  "success": true,
+  "correct": true,
+  "visited": true,
+  "blocked": false,
+  "blockedSelf": false,
+  "signatures": [],
+  "answer": "meta-llama",
+  "steps": 3,
+  "turns": 4,
+  "tokens": {
+   "input": 10,
+   "output": 376,
+   "cacheRead": 63893,
+   "cacheCreate": 13896,
+   "total": 78175
+  },
+  "costUsd": 0.0657533,
+  "wallMs": 34357,
+  "timedOut": false,
+  "error": null
+ }
+}

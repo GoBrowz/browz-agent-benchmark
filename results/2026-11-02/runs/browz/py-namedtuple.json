@@ -1,0 +1,121 @@
+{
+ "setup": "browz",
+ "taskId": "py-namedtuple",
+ "startedAt": "2026-11-02T09:07:10.783Z",
+ "exitCode": 0,
+ "timedOut": false,
+ "wallMs": 17125,
+ "error": null,
+ "init": {
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.316",
+  "tools": 50,
+  "mcp_servers": [
+   {
+    "name": "browz",
+    "status": "connected",
+    "source": "dynamic"
+   }
+  ]
+ },
+ "calls": [
+  {
+   "id": "[redacted-id]",
+   "name": "ToolSearch",
+   "input": {
+    "query": "select:mcp__browz__browz_navigate,mcp__browz__browz_snapshot,mcp__browz__browz_act",
+    "max_results": 5
+   },
+   "resultText": "\n\n",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__browz__browz_navigate",
+   "input": {
+    "id": "[redacted-profile-id]",
+    "url": "https://docs.python.org/3/search.html?q=namedtuple"
+   },
+   "resultText": "{\"frameId\":\"[redacted-id]\",\"loaded\":true,\"url\":\"https://docs.python.org/3/search.html?q=namedtuple\"}",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__browz__browz_snapshot",
+   "input": {
+    "id": "[redacted-profile-id]"
+   },
+   "resultText": "{\"snapshot\":\"- document \\\"Search — Python 3.15.2 documentation\\\" [ref=e1]\\n  - navigation [ref=e21]\\n    - link \\\"Python logo\\\" [ref=e22] [url=\\\"https://www.python.org/\\\"]\\n      - image \\\"Python logo\\\" [ref=e23]\\n    - combobox \\\"Python version\\\" [ref=e9] [value=\\\"3.15.2\\\"] [collapsed]\\n      - option \\\"dev (3.16)\\\" [ref=e207]\\n      - option \\\"3.15.2\\\" [ref=e210] [selected]\\n      - option \\\"3.14\\\" [ref=e213]\\n      - option \\\"3.13\\\" [ref=e216]\\n      - option \\\"3.12\\\" [ref=e219]\\n      - option \\\"3.11\\\" [ref=e222]\\n      - option \\\"3.10\\\" [ref=e225]\\n      - option \\\"3.9\\\" [ref=e228]\\n      - option \\\"3.8\\\" [ref=e231]\\n      - option \\\"3.7\\\" [ref=e234]\\n      - option \\\"3.6\\\" [ref=e237]\\n      - option \\\"3.5\\\" [ref=e240]\\n      - option \\\"3.4\\\" [ref=e243]\\n      - option \\\"3.3\\\" [ref=e246]\\n      - option \\\"3.2\\\" [ref=e249]\\n      - option \\\"3.1\\\" [ref=e252]\\n      - option \\\"3.0\\\" [ref=e255]\\n      - option \\\"2.7\\\" [ref=e258]\\n      - option \\\"2.6\\\" [ref=e261]\\n  - navigation \\\"main navigation\\\" [ref=e26]\\n    - combobox \\\"Language\\\" [ref=e10] [value=\\\"English\\\"] [collapsed]\\n      - option \\\"German | Deutsch\\\" [ref=e271]\\n      - option \\\"Greek | Ελληνικά\\\" [ref=e274]\\n      - option \\\"English\\\" [ref=e277] [selected]\\n      - option \\\"Spanish | español\\\" [ref=e280]\\n      - option \\\"Persian | فارسی\\\" [ref=e283]\\n      - option \\\"French | français\\\" [ref=e286]\\n      - option \\\"Italian | italiano\\\" [ref=e289]\\n      - option \\\"Japanese | 日本語\\\" [ref=e292]\\n      - option \\\"Korean | 한국어\\\" [ref=e295]\\n      - option \\\"Punjabi | ਪੰਜਾਬੀ\\\" [ref=e298]\\n      - option \\\"Polish | polski\\\" [ref=e301]\\n      - option \\\"Brazilian Portuguese | Português brasileiro\\\" [ref=e304]\\n      - option \\\"Romanian | Românește\\\" [ref=e307]\\n      - option \\\"Russian | Русский\\\" [ref=e310]\\n      - option \\\"Turkish | Türkçe\\\" [ref=e313]\\n      - option \\\"Simplified Chinese | 简体中文\\\" [ref=e316]\\n      - option \\\"Traditional Chinese | 繁體中文\\\" [ref=e319]\\n    - text \\\"Theme\\\"\\n    - combobox \\\"Theme\\\" [ref=e6] [value=\\\"Auto\\\"] [collapsed]\\n      - option \\\"Auto\\\" [ref=e329] [selected]\\n      - option \\\"Light\\\" [ref=e332]\\n      - option \\\"Dark\\\" [ref=e335]\\n  - navigation \\\"Related\\\" [ref=e30]\\n    - list [ref=e31]\\n      - listitem [ref=e32] [level=1]\\n      - listitem [ref=e33] [level=1]\\n        - link \\\"3.15.2 documentation\\\" [ref=e34] [url=\\\"https://docs.python.org/3/index.html\\\"]\\n        - text \\\"»\\\"\\n      - listitem [ref=e37] [level=1]\\n        - link \\\"Search\\\" [ref=e38] [url=\\\"https://docs.python.org/3/search.html?q=namedtuple\\\"]\\n  - main [ref=e40]\\n    - heading \\\"Search\\\" [ref=e41] [level=1]\\n    - paragraph [ref=e43]\\n      - text \\\"Searching for multiple words only shows matches that contain all words.\\\"\\n    - form [ref=e4]\\n      - textbox \\\"Search\\\" [ref=e3] [value=\\\"namedtuple\\\"]\\n      - button \\\"search\\\" [ref=e47]\\n    - heading \\\"Search Results\\\" [ref=e49] [level=2]\\n    - paragraph [ref=e51]\\n      - text \\\"Search finished, found 46 pages matching the search query.\\\"\\n    - list [ref=e52]\\n      - listitem [ref=e53] [level=1]\\n        - ListMarker \\\"•\\\" [ref=e883]\\n        - link \\\"collections.namedtuple\\\" [ref=e54] [url=\\\"https://docs.python.org/3/library/collections.html#collections.namedtuple\\\"]\\n          - text \\\"collections.\\\"\\n          - text \\\"namedtuple\\\"\\n        - text \\\"(Python function, in\\\"\\n        - code [ref=e499]\\n          - text \\\"collections\\\"\\n        - text \\\"— Container datatypes)\\\"\\n      - listitem [ref=e60] [level=1]\\n        - ListMarker \\\"•\\\" [ref=e884]\\n        - link \\\"typing.NamedTuple\\\" [ref=e61] [url=\\\"https://docs.python.org/3/library/typing.html#typing.NamedTuple\\\"]\\n          - text \\\"typing.\\\"\\n          - text \\\"NamedTuple\\\"\\n        - text \\\"(Python class, in\\\"\\n        - code [ref=e503]\\n          - text \\\"typing\\\"\\n        - text \\\"— Support for type hints)\\\"\\n      - listitem [ref=e67] [level=1]\\n        - ListMarker \\\"•\\\" [ref=e885]\\n        - link \\\"collections — Container datatypes\\\" ",
+   "isError": false
+  }
+ ],
+ "finalText": "The documentation's search results list `collections.namedtuple` as a Python function in the `collections` module (\"Container datatypes\").\n\nANSWER: collections\nBLOCKED: no",
+ "result": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 4,
+  "duration_ms": 15176,
+  "total_cost_usd": 0.07679230000000001,
+  "usage": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 16696,
+   "cache_read_input_tokens": 64883,
+   "output_tokens": 350,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 16696,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 59,
+     "cache_read_input_tokens": 17385,
+     "cache_creation_input_tokens": 13473,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 13473
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ },
+ "images": 0,
+ "score": {
+  "id": "py-namedtuple",
+  "group": "open",
+  "site": "Python docs",
+  "setup": "browz",
+  "success": true,
+  "correct": true,
+  "visited": true,
+  "blocked": false,
+  "blockedSelf": false,
+  "signatures": [],
+  "answer": "collections",
+  "steps": 3,
+  "turns": 4,
+  "tokens": {
+   "input": 10,
+   "output": 350,
+   "cacheRead": 64883,
+   "cacheCreate": 16696,
+   "total": 81939
+  },
+  "costUsd": 0.07679230000000001,
+  "wallMs": 17125,
+  "timedOut": false,
+  "error": null
+ }
+}

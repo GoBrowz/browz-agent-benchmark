@@ -1,0 +1,122 @@
+{
+ "setup": "playwright",
+ "taskId": "google-sydney-tz",
+ "startedAt": "2026-11-02T09:14:05.066Z",
+ "exitCode": 0,
+ "timedOut": false,
+ "wallMs": 23496,
+ "error": null,
+ "init": {
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.316",
+  "tools": 39,
+  "mcp_servers": [
+   {
+    "name": "playwright",
+    "status": "connected",
+    "source": "dynamic"
+   }
+  ]
+ },
+ "calls": [
+  {
+   "id": "[redacted-id]",
+   "name": "ToolSearch",
+   "input": {
+    "query": "select:mcp__playwright__browser_navigate,mcp__playwright__browser_type,mcp__playwright__browser_snapshot,mcp__playwright__browser_press_key",
+    "max_results": 5
+   },
+   "resultText": "\n\n\n",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__playwright__browser_navigate",
+   "input": {
+    "url": "https://www.google.com/search?q=time+zone+Sydney+Australia"
+   },
+   "resultText": "### Ran Playwright code\n```js\nawait page.goto('https://www.google.com/search?q=time+zone+Sydney+Australia');\n```\n### Page\n- Page URL: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dtime%2Bzone%2BSydney%2BAustralia%26sei%3D[redacted-token]&q=[redacted-token]\n- Page Title: https://www.google.com/search?q=time+zone+Sydney+Australia&sei=[redacted-token]\n- HTTP status: 429\n- Console: 2 errors, 1 warnings\n### Snapshot\n- [Snapshot](.playwright-mcp/page-2026-11-02T09-14-19-657Z.yml)\n### Events\n- New console entries: .playwright-mcp/console-2026-11-02T09-14-17-558Z.log#L1-L4",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__playwright__browser_snapshot",
+   "input": {},
+   "resultText": "### Page\n- Page URL: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dtime%2Bzone%2BSydney%2BAustralia%26sei%3D[redacted-token]&q=[redacted-token]\n- Page Title: https://www.google.com/search?q=time+zone+Sydney+Australia&sei=[redacted-token]\n- HTTP status: 429\n- Console: 2 errors, 2 warnings\n### Snapshot\n```yaml\n- generic [ref=f2e2]:\n  - separator [ref=f2e3]\n  - iframe [ref=f2e8]:\n    - generic [ref=f3e2]:\n      - generic [ref=f3e3]:\n        - checkbox \"I'm not a robot\" [ref=f3e7]\n        - generic [aria-hidden] [ref=f3e11]: I'm not a robot\n      - generic [ref=f3e12]: reCAPTCHA\n  - separator [ref=f2e9]\n  - generic [ref=f2e10]:\n    - text: About this page Our systems have detected unusual traffic from your computer network. This page checks to see if it's really you sending the requests, and not a robot.\n    - link \"Why did this happen?\" [ref=f2e11] [cursor=pointer]:\n      - /url: \"#\"\n    - generic [ref=f2e12]: \"IP address: [redacted-ip]Time: 2026-11-02T09:14:18ZURL: https://www.google.com/search?q=time+zone+Sydney+Australia&sei=[redacted-token]\"\n```\n### Events\n- New console entries: .playwright-mcp/console-2026-11-02T09-14-17-558Z.log#L5",
+   "isError": false
+  }
+ ],
+ "finalText": "Google blocked the search with a reCAPTCHA page (\"unusual traffic\", HTTP 429). The rules say to stop if a CAPTCHA blocks me, so I didn't try to get past it. I have no answer from the site.\n\nANSWER: NONE\nBLOCKED: yes",
+ "result": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 4,
+  "duration_ms": 15432,
+  "total_cost_usd": 0.0254172,
+  "usage": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 3773,
+   "cache_read_input_tokens": 63452,
+   "output_tokens": 396,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 3773,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 97,
+     "cache_read_input_tokens": 17127,
+     "cache_creation_input_tokens": 808,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 808
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ },
+ "images": 0,
+ "score": {
+  "id": "google-sydney-tz",
+  "group": "protected",
+  "site": "Google Search",
+  "setup": "playwright",
+  "success": false,
+  "correct": false,
+  "visited": true,
+  "blocked": true,
+  "blockedSelf": true,
+  "signatures": [
+   "google-sorry",
+   "unusual-traffic",
+   "not-a-robot"
+  ],
+  "answer": null,
+  "steps": 3,
+  "turns": 4,
+  "tokens": {
+   "input": 10,
+   "output": 396,
+   "cacheRead": 63452,
+   "cacheCreate": 3773,
+   "total": 67631
+  },
+  "costUsd": 0.0254172,
+  "wallMs": 23496,
+  "timedOut": false,
+  "error": null
+ }
+}

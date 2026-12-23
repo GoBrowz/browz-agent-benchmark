@@ -1,0 +1,121 @@
+{
+ "setup": "browz",
+ "taskId": "google-sydney-tz",
+ "startedAt": "2026-11-02T09:16:34.489Z",
+ "exitCode": 0,
+ "timedOut": false,
+ "wallMs": 12564,
+ "error": null,
+ "init": {
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.316",
+  "tools": 50,
+  "mcp_servers": [
+   {
+    "name": "browz",
+    "status": "connected",
+    "source": "dynamic"
+   }
+  ]
+ },
+ "calls": [
+  {
+   "id": "[redacted-id]",
+   "name": "ToolSearch",
+   "input": {
+    "query": "select:mcp__browz__browz_navigate,mcp__browz__browz_snapshot,mcp__browz__browz_act,mcp__browz__browz_wait",
+    "max_results": 5
+   },
+   "resultText": "\n\n\n",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__browz__browz_navigate",
+   "input": {
+    "id": "[redacted-profile-id]",
+    "url": "https://www.google.com/search?q=current+time+in+Sydney+Australia+time+zone"
+   },
+   "resultText": "{\"frameId\":\"[redacted-id]\",\"loaded\":true,\"url\":\"https://www.google.com/search?q=current+time+in+Sydney+Australia+time+zone\"}",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__browz__browz_snapshot",
+   "input": {
+    "id": "[redacted-profile-id]"
+   },
+   "resultText": "{\"snapshot\":\"- document \\\"current time in Sydney Australia time zone - Google Search\\\" [ref=e2]\\n  - link \\\"Skip to main content\\\" [ref=e10]\\n  - link \\\"Accessibility help\\\" [ref=e12] [url=\\\"https://support.google.com/websearch/answer/181196?hl=en-AU\\\"]\\n  - search [ref=e5]\\n    - link \\\"Go to Google Home\\\" [ref=e15] [url=\\\"https://www.google.com/webhp?hl=en&ictx=0&sa=X&ved=[redacted-token]\\\"]\\n      - image \\\"Go to Google Home\\\" [ref=e16]\\n    - combobox \\\"Search\\\" [ref=e6] [value=\\\"current time in Sydney Australia time zone\\\"] [collapsed]\\n      - text \\\"current time in Sydney Australia time zone\\\"\\n    - button \\\"Clear\\\" [ref=e471]\\n    - button \\\"Search by voice\\\" [ref=e478]\\n    - button \\\"Search by image\\\" [ref=e482]\\n  - button \\\"Settings\\\" [ref=e625]\\n  - button \\\"Share\\\" [ref=e630]\\n  - button \\\"Google apps\\\" [ref=e25] [collapsed]\\n  - link \\\"Sign in\\\" [ref=e28] [url=\\\"https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/search%3Fq%3Dcurrent%2Btime%2Bin%2BSydney%2BAustralia%2Btime%2Bzone%26sei%3D[redacted-token]&ec=futura_srp_og_si_72236_p\\\"]\\n  - navigation [ref=e30]\\n    - list [ref=e683]\\n      - listitem [ref=e684] [level=1]\\n        - link \\\"AI Mode\\\" [ref=e32] [url=\\\"https://www.google.com/search?q=current+time+in+Sydney+Australia+time+zone&sca_esv=[redacted-token]&sxsrf=[redacted-token]&udm=50&fbs=[redacted-token]\\\"]\\n      - listitem [ref=e691] [level=1]\\n        - link \\\"All\\\" [ref=e34] [disabled]\\n      - listitem [ref=e694] [level=1]\\n        - link \\\"News\\\" [ref=e36] [url=\\\"https://www.google.com/search?sca_esv=[redacted-token]&sxsrf=[redacted-token]&q=current+time+in+Sydney+Australia+time+zone&tbm=nws&source=lnms&fbs=[redacted-token]\\\"]\\n      - listitem [ref=e697] [level=1]\\n        - link \\\"Forums\\\" [ref=e38] [url=\\\"https://www.google.com/search?sca_esv=[redacted-token]&sxsrf=[redacted-token]&udm=forums&fbs=[redacted-token]\\\"]\\n      - listitem [ref=e700] [level=1]\\n        - link \\\"Images\\\" [ref=e40] [url=\\\"https://www.google.com/search?sca_esv=[redacted-token]&sxsrf=[redacted-token]&udm=2&fbs=[redacted-token]\\\"]\\n      - listitem [ref=e703] [level=1]\\n        - link \\\"Shopping\\\" [ref=e42] [url=\\\"https://www.google.com/search?sca_esv=[redacted-token]&sxsrf=[redacted-token]&udm=28&fbs=[redacted-token]\\\"]\\n      - listitem [ref=e706] [level=1]\\n        - link \\\"Videos\\\" [ref=e44] [url=\\\"https://www.google.com/search?sca_esv=[redacted-token]&sxsrf=[redacted-token]&udm=vids&fbs=[redacted-token]\\\"]\\n      - listitem [ref=e709] [level=1]\\n        - button \\\"More filters\\\" [ref=e710] [collapsed]\\n          - generic \\\"More filters\\\" [ref=e711]\\n            - text \\\"More\\\"\\n    - button \\\"Tools\\\" [ref=e748] [collapsed]\\n  - heading \\\"Search Results\\\" [ref=e50] [level=1]\\n  - main [ref=e52]\\n    - heading \\\"8:16:47 pm\\\" [ref=e3] [level=2]\\n    - text \\\"Monday,\\\"\\n    - text \\\"2 November 202",
+   "isError": false
+  }
+ ],
+ "finalText": "Google's time widget for Sydney NSW shows 8:16:47 pm on Monday, 2 November 2026, labelled \"(AEDT)\". Several of the web results agree that the current zone is Australian Eastern Daylight Time, UTC+11.\n\nSome of the other results contradict this. thetimenow.com shows \"UTC/GMT +10 hours\", and 24timezones lists AEST alongside AEDT. I went with the Google widget and the results that say AEDT, UTC+11.\n\nANSWER: AEDT (UTC+11)\nBLOCKED: no",
+ "result": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 4,
+  "duration_ms": 9995,
+  "total_cost_usd": 0.082825,
+  "usage": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 17791,
+   "cache_read_input_tokens": 65710,
+   "output_tokens": 507,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 17791,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 190,
+     "cache_read_input_tokens": 17802,
+     "cache_creation_input_tokens": 14151,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 14151
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ },
+ "images": 0,
+ "score": {
+  "id": "google-sydney-tz",
+  "group": "protected",
+  "site": "Google Search",
+  "setup": "browz",
+  "success": true,
+  "correct": true,
+  "visited": true,
+  "blocked": false,
+  "blockedSelf": false,
+  "signatures": [],
+  "answer": "AEDT (UTC+11)",
+  "steps": 3,
+  "turns": 4,
+  "tokens": {
+   "input": 10,
+   "output": 507,
+   "cacheRead": 65710,
+   "cacheCreate": 17791,
+   "total": 84018
+  },
+  "costUsd": 0.082825,
+  "wallMs": 12564,
+  "timedOut": false,
+  "error": null
+ }
+}

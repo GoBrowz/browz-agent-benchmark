@@ -1,0 +1,140 @@
+{
+ "setup": "playwright",
+ "taskId": "coursera-ml",
+ "startedAt": "2026-11-02T09:06:43.132Z",
+ "exitCode": 0,
+ "timedOut": false,
+ "wallMs": 36237,
+ "error": null,
+ "init": {
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.316",
+  "tools": 39,
+  "mcp_servers": [
+   {
+    "name": "playwright",
+    "status": "connected",
+    "source": "dynamic"
+   }
+  ]
+ },
+ "calls": [
+  {
+   "id": "[redacted-id]",
+   "name": "ToolSearch",
+   "input": {
+    "query": "select:mcp__playwright__browser_navigate,mcp__playwright__browser_snapshot,mcp__playwright__browser_find",
+    "max_results": 5
+   },
+   "resultText": "\n\n",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__playwright__browser_navigate",
+   "input": {
+    "url": "https://www.coursera.org/search?query=Machine%20Learning%20Specialization"
+   },
+   "resultText": "### Ran Playwright code\n```js\nawait page.goto('https://www.coursera.org/search?query=Machine%20Learning%20Specialization');\n```\n### Page\n- Page URL: https://www.coursera.org/search?query=Machine%20Learning%20Specialization\n- Page Title: Coursera | Online Courses From Top Universities. Join for Free\n### Snapshot\n- [Snapshot](.playwright-mcp/page-2026-11-02T09-06-57-357Z.yml)\n### Events\n- New console entries: .playwright-mcp/console-2026-11-02T09-06-55-219Z.log#L1-L23",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__playwright__browser_find",
+   "input": {
+    "regex": "/Machine Learning/i",
+    "maxResults": 10
+   },
+   "resultText": "### Result\nFound 46 matches for /Machine Learning/i (showing first 10):\n\n- generic [ref=e4]:\n  - generic [ref=e6]:\n    - navigation [ref=e7]:\n      - generic [ref=e30]:\n        - generic [ref=e31]:\n          ...\n          - button \"Degrees\" [ref=e47] [cursor=pointer]\n        - search [ref=e52]:\n          - generic [ref=e56]:\n            - combobox \"Search catalog\" [ref=e57]: Machine Learning Specialization\n            - generic [ref=e58]:\n              - button \"Clear search\" [ref=e59] [cursor=pointer]\n              - button \"Search\" [ref=e64] [cursor=pointer]\n\n----\n\n- generic [ref=e4]:\n  - main [ref=e74]:\n    - region \"Search Results Frame\" [ref=e80]:\n      - generic [ref=e84]:\n        - heading \"Results for \\\"Machine Learning Specialization\\\"\" [level=2] [ref=e89]\n        - generic [ref=e95]:\n          - button \"Filter & Sort\" [ref=e96] [cursor=pointer]\n          - separator [aria-hidden] [ref=e101]\n\n----\n\n- generic [ref=e4]:\n  - main [ref=e74]:\n    - region \"Search Results Frame\" [ref=e80]:\n      - generic [ref=e84]:\n        - generic [ref=e95]:\n          - generic [ref=e102]:\n            - button \"Language\" [ref=e122] [cursor=pointer]\n            - button \"Level\" [ref=e128] [cursor=pointer]\n            - generic [ref=e133]:\n              - button \"Core Machine Learning Concepts and Methods\" [ref=e738] [cursor=pointer]\n              - button \"Machine Learning Tools and Libraries\" [ref=e748] [cursor=pointer]\n        - region \"Search Results\" [ref=e140]:\n          - list [ref=e143]:\n            - listitem [ref=e144]:\n\n----\n\n- generic [ref=e4]:\n  - main [ref=e74]:\n    - region \"Search Results Frame\" [ref=e80]:\n      - generic [ref=e84]:\n        - region \"Search Results\" [ref=e140]:\n          - list [ref=e143]:\n            - listitem [ref=e144]:\n              - generic [ref=e154] [cursor=pointer]:\n                - generic [ref=e155]:\n                  - generic \"DeepLearning.AI, Stanford Online\" [ref=e158]:\n                    - paragraph [ref=e163]: Multiple educators\n                  - link \"Machine Learning, offered by DeepLearning.AI, Stanford Online, SPECIALIZATION\" [ref=e165]:\n                    - /url: /specializations/machine-learning-introduction\n                    - heading \"Machine Learning\" [level=3] [ref=e166]\n                - paragraph [ref=e169]:\n                  - generic [ref=e170]: \"Skills you'll gain:\"\n                  - text: Unsupervised Learning, Supervised Learning, Artificial Intelligence and Machine Learning (AI/ML), Model Training, Applied Machine Learning, Machine Learning Algorithms, Trans [page text cut: 296 characters]\n                - generic [ref=e171]:\n                  - generic:\n                    - generic: 4.9 stars, 39K reviews, Beginner, Specialization, 1 - 3 Months\n\n----\n\n- generic [ref=e4]:\n  - main [ref=e74]:\n    - region \"Search Results Frame\" [ref=e80]:\n      - generic [ref=e84]:\n        - region \"Search Results\" [ref=e140]:\n          - list [ref=e143]:\n            - listitem [ref=e177]:\n              - generic [ref=e185] [cursor=pointer]:\n                - generic [ref=e186]:\n                  - generic \"University of Washington\" [ref=e189]:\n                    - paragraph [ref=e192]: University of Washington\n                  - link \"Machine Learning, offered by University of Washington, SPECIALIZATION\" [ref=e194]:\n                    - /url: /specializations/machine-learning\n                    - heading \"Machine Learning\" [level=3] [ref=e195]\n                - paragraph [ref=e198]:\n                  - generic [ref=e199]: \"Skills you'll gain:\"\n                  - text: Model Evaluation, Classification Algorithms, Regression Analysis, Applied Machine Learning, Machine Learning Methods, Machine Learning, Image Analys",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__playwright__browser_navigate",
+   "input": {
+    "url": "https://www.coursera.org/specializations/machine-learning-introduction"
+   },
+   "resultText": "### Ran Playwright code\n```js\nawait page.goto('https://www.coursera.org/specializations/machine-learning-introduction');\n```\n### Page\n- Page URL: https://www.coursera.org/specializations/machine-learning-introduction\n- Page Title: Machine Learning | Coursera\n### Snapshot\n- [Snapshot](.playwright-mcp/page-2026-11-02T09-07-05-590Z.yml)\n### Events\n- New console entries: .playwright-mcp/console-2026-11-02T09-07-03-323Z.log#L1-L23",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__playwright__browser_find",
+   "input": {
+    "regex": "/instructor/i",
+    "maxResults": 8
+   },
+   "resultText": "### Result\nFound 7 matches for /instructor/i:\n\n- generic [ref=f1e3]:\n  - generic [ref=f1e76]:\n    - main [ref=f1e79]:\n      - generic [ref=f1e105]:\n        - generic [ref=f1e110]:\n          - generic [ref=f1e119]:\n            - generic [ref=f1e125]:\n              - generic [ref=f1e133]:\n                - paragraph [ref=f1e135]:\n                  - generic [ref=f1e136]:\n                    - text: \"Instructors:\"\n                    - link \"Andrew Ng\" [ref=f1e137] [cursor=pointer]:\n                      - /url: /instructor/andrewng\n                    - button \"+3 more\" [ref=f1e138] [cursor=pointer]\n                - generic [ref=f1e141]:\n                  - generic [ref=f1e142]: Top Instructor\n                  - generic [ref=f1e144]: Top AI program\n            - button \"Enroll for free Starts Nov 2\" [ref=f1e151] [cursor=pointer]:\n              - generic [ref=f1e153]:\n\n----\n\n- generic [ref=f1e3]:\n  - generic [ref=f1e76]:\n    - main [ref=f1e79]:\n      - generic [ref=f1e338]:\n        - generic [ref=f1e388]:\n          ...\n          - generic [ref=f1e453]:\n            ...\n            - generic [ref=f1e469]:\n              ...\n              - button \"View eligible degrees\" [ref=f1e473] [cursor=pointer]\n        - generic [ref=f1e476]:\n          - generic [ref=f1e477]:\n            - heading \"Instructors\" [level=3] [ref=f1e479]\n            - generic [ref=f1e481]:\n              - img \"Andrew Ng\" [ref=f1e483]\n              - generic [ref=f1e484]:\n                - generic [ref=f1e485]: Top Instructor\n                - link \"Andrew Ng\" [ref=f1e489] [cursor=pointer]:\n                  - /url: /instructor/andrewng\n                - generic [ref=f1e490]: Stanford Online\n                - generic [ref=f1e491]:\n                  - generic [ref=f1e492]: 53 Courses\n                  - generic [aria-hidden] [ref=f1e493]: •\n                  - generic [ref=f1e494]: 10,069,203 learners\n            - button \"View all 4 instructors\" [ref=f1e495] [cursor=pointer]\n          - generic [ref=f1e497]:\n            - heading \"Offered by\" [level=3] [ref=f1e499]\n            - generic [ref=f1e503]:",
+   "isError": false
+  }
+ ],
+ "finalText": "The Machine Learning Specialization (DeepLearning.AI and Stanford Online) lists Andrew Ng first among its 4 instructors on its Coursera page. He is tagged \"Top Instructor\" and affiliated with Stanford Online. I read this from the page. I didn't open the full list of the other three.\n\nANSWER: Andrew Ng\nBLOCKED: no",
+ "result": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 6,
+  "duration_ms": 32404,
+  "total_cost_usd": 0.0381965,
+  "usage": {
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 6043,
+   "cache_read_input_tokens": 82005,
+   "output_tokens": 580,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 6043,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 126,
+     "cache_read_input_tokens": 18884,
+     "cache_creation_input_tokens": 1321,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1321
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ },
+ "images": 0,
+ "score": {
+  "id": "coursera-ml",
+  "group": "open",
+  "site": "Coursera",
+  "setup": "playwright",
+  "success": true,
+  "correct": true,
+  "visited": true,
+  "blocked": false,
+  "blockedSelf": false,
+  "signatures": [],
+  "answer": "Andrew Ng",
+  "steps": 5,
+  "turns": 6,
+  "tokens": {
+   "input": 12,
+   "output": 580,
+   "cacheRead": 82005,
+   "cacheCreate": 6043,
+   "total": 88640
+  },
+  "costUsd": 0.0381965,
+  "wallMs": 36237,
+  "timedOut": false,
+  "error": null
+ }
+}

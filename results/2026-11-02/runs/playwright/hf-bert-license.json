@@ -1,0 +1,118 @@
+{
+ "setup": "playwright",
+ "taskId": "hf-bert-license",
+ "startedAt": "2026-11-02T09:07:36.821Z",
+ "exitCode": 0,
+ "timedOut": false,
+ "wallMs": 13539,
+ "error": null,
+ "init": {
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.316",
+  "tools": 39,
+  "mcp_servers": [
+   {
+    "name": "playwright",
+    "status": "connected",
+    "source": "dynamic"
+   }
+  ]
+ },
+ "calls": [
+  {
+   "id": "[redacted-id]",
+   "name": "ToolSearch",
+   "input": {
+    "query": "select:mcp__playwright__browser_navigate,mcp__playwright__browser_snapshot",
+    "max_results": 5
+   },
+   "resultText": "\n",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__playwright__browser_navigate",
+   "input": {
+    "url": "https://huggingface.co/google-bert/bert-base-uncased"
+   },
+   "resultText": "### Ran Playwright code\n```js\nawait page.goto('https://huggingface.co/google-bert/bert-base-uncased');\n```\n### Page\n- Page URL: https://huggingface.co/google-bert/bert-base-uncased\n- Page Title: google-bert/bert-base-uncased · Hugging Face\n### Snapshot\n- [Snapshot](.playwright-mcp/page-2026-11-02T09-07-44-944Z.yml)",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__playwright__browser_snapshot",
+   "input": {},
+   "resultText": "### Page\n- Page URL: https://huggingface.co/google-bert/bert-base-uncased\n- Page Title: google-bert/bert-base-uncased · Hugging Face\n### Snapshot\n```yaml\n- generic [active] [ref=e1]:\n  - generic [ref=e2]:\n    - banner [ref=e4]:\n      - generic [ref=e5]:\n        - generic [ref=e6]:\n          - link \"Hugging Face's logo Hugging Face\" [ref=e7] [cursor=pointer]:\n            - /url: /\n            - img \"Hugging Face's logo\" [ref=e8]\n            - generic [ref=e9]: Hugging Face\n          - textbox \"Search models, datasets, users...\" [ref=e11]\n        - navigation \"Main\" [ref=e14]:\n          - list [ref=e15]:\n            - listitem [ref=e16]:\n              - link \"Models\" [ref=e17] [cursor=pointer]:\n                - /url: /models\n            - listitem [ref=e22]:\n              - link \"Datasets\" [ref=e23] [cursor=pointer]:\n                - /url: /datasets\n            - listitem [ref=e29]:\n              - link \"Spaces\" [ref=e30] [cursor=pointer]:\n                - /url: /spaces\n            - listitem [ref=e35]:\n              - link \"Buckets\" [ref=e36] [cursor=pointer]:\n                - /url: /storage\n            - listitem [ref=e41]:\n              - link \"Docs\" [ref=e42] [cursor=pointer]:\n                - /url: /docs\n            - listitem [ref=e47]:\n              - link \"Pricing\" [ref=e48] [cursor=pointer]:\n                - /url: /pricing\n            - listitem [ref=e49]:\n              - generic [ref=e50]:\n                - button [ref=e51] [cursor=pointer]\n                - navigation:\n                  - list:\n                    - listitem:\n                      - generic: Website\n                      - list:\n                        - listitem:\n                          - link:\n                            - /url: /tasks\n                        - listitem:\n                          - link:\n                            - /url: /chat\n                        - listitem:\n                          - link:\n                            - /url: /collections\n                        - listitem:\n                          - link:\n                            - /url: /languages\n                        - listitem:\n                          - link:\n                            - /url: /organizations\n                    - listitem:\n                      - generic: Community\n                      - list:\n                        - listitem:\n                          - link:\n                            - /url: /blog\n                        - listitem:\n                          - link:\n                            - /url: /posts\n                        - listitem:\n                          - link:\n                            - /url: /papers\n                        - listitem:\n                          - link:\n                            - /url: /hardware\n                        - listitem:\n                          - link:\n                            - /url: /learn\n                        - listitem:\n                          - link:\n                            - /url: /join/discord\n                        - listitem:\n                          - link:\n                            - /url: https://discuss.huggingface.co/\n                        - listitem:\n                          - link:\n                            - /url: https://github.com/huggingface\n                    - listitem:\n                      - generic: Solutions\n                      - list:\n                        - listitem:\n                          - link:\n                            - /url: /enterprise\n                        - listitem:\n                          - link:\n                            - /url: /pro\n                        - listitem:\n                          - link:\n                            - /url: /support\n                        - listitem:\n                          - link:\n                            - /url: /inference/models\n                        - listitem:\n                          - link:\n                            - /url: /inference-endpoints\n            ",
+   "isError": false
+  }
+ ],
+ "finalText": "The model card shows the licence as apache-2.0, in the \"License: apache-2.0\" badge near the top of the page.\n\nANSWER: apache-2.0\nBLOCKED: no",
+ "result": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 4,
+  "duration_ms": 9428,
+  "total_cost_usd": 0.075591,
+  "usage": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 16633,
+   "cache_read_input_tokens": 62190,
+   "output_tokens": 282,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 16633,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 61,
+     "cache_read_input_tokens": 16360,
+     "cache_creation_input_tokens": 14435,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 14435
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ },
+ "images": 0,
+ "score": {
+  "id": "hf-bert-license",
+  "group": "open",
+  "site": "Hugging Face",
+  "setup": "playwright",
+  "success": true,
+  "correct": true,
+  "visited": true,
+  "blocked": false,
+  "blockedSelf": false,
+  "signatures": [],
+  "answer": "apache-2.0",
+  "steps": 3,
+  "turns": 4,
+  "tokens": {
+   "input": 10,
+   "output": 282,
+   "cacheRead": 62190,
+   "cacheCreate": 16633,
+   "total": 79115
+  },
+  "costUsd": 0.075591,
+  "wallMs": 13539,
+  "timedOut": false,
+  "error": null
+ }
+}

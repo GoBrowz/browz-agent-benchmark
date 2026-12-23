@@ -1,0 +1,121 @@
+{
+ "setup": "browz",
+ "taskId": "google-light",
+ "startedAt": "2026-11-02T09:15:27.971Z",
+ "exitCode": 0,
+ "timedOut": false,
+ "wallMs": 59798,
+ "error": null,
+ "init": {
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.316",
+  "tools": 50,
+  "mcp_servers": [
+   {
+    "name": "browz",
+    "status": "connected",
+    "source": "dynamic"
+   }
+  ]
+ },
+ "calls": [
+  {
+   "id": "[redacted-id]",
+   "name": "ToolSearch",
+   "input": {
+    "query": "select:mcp__browz__browz_navigate,mcp__browz__browz_snapshot,mcp__browz__browz_act,mcp__browz__browz_wait",
+    "max_results": 10
+   },
+   "resultText": "\n\n\n",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__browz__browz_navigate",
+   "input": {
+    "id": "[redacted-profile-id]",
+    "url": "https://www.google.com/search?q=speed+of+light+in+metres+per+second"
+   },
+   "resultText": "{\"frameId\":\"[redacted-id]\",\"loaded\":true,\"url\":\"https://www.google.com/search?q=speed+of+light+in+metres+per+second\"}",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__browz__browz_snapshot",
+   "input": {
+    "id": "[redacted-profile-id]"
+   },
+   "resultText": "{\"snapshot\":\"- document \\\"speed of light in metres per second - Google Search\\\" [ref=e2]\\n  - link \\\"Skip to main content\\\" [ref=e16]\\n  - link \\\"Accessibility help\\\" [ref=e18] [url=\\\"https://support.google.com/websearch/answer/181196?hl=en-AU\\\"]\\n  - search [ref=e6]\\n    - link \\\"Go to Google Home\\\" [ref=e21] [url=\\\"https://www.google.com/webhp?hl=en&ictx=0&sa=X&ved=[redacted-token]\\\"]\\n      - image \\\"Go to Google Home\\\" [ref=e22]\\n    - combobox \\\"Search\\\" [ref=e7] [value=\\\"speed of light in metres per second\\\"] [collapsed]\\n      - text \\\"speed of light in metres per second\\\"\\n    - button \\\"Clear\\\" [ref=e705]\\n    - button \\\"Search by voice\\\" [ref=e712]\\n    - button \\\"Search by image\\\" [ref=e716]\\n  - button \\\"Settings\\\" [ref=e859]\\n  - button \\\"Share\\\" [ref=e864]\\n  - button \\\"Google apps\\\" [ref=e31] [collapsed]\\n  - link \\\"Sign in\\\" [ref=e34] [url=\\\"https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/search%3Fq%3Dspeed%2Bof%2Blight%2Bin%2Bmetres%2Bper%2Bsecond%26sei%3D[redacted-token]&ec=futura_srp_og_si_72236_p\\\"]\\n  - navigation [ref=e36]\\n    - list [ref=e917]\\n      - listitem [ref=e918] [level=1]\\n        - link \\\"AI Mode\\\" [ref=e38] [url=\\\"https://www.google.com/search?q=speed+of+light+in+metres+per+second&sca_esv=[redacted-token]&sxsrf=[redacted-token]&udm=50&fbs=[redacted-token]\\\"]\\n      - listitem [ref=e925] [level=1]\\n        - link \\\"All\\\" [ref=e40] [disabled]\\n      - listitem [ref=e928] [level=1]\\n        - link \\\"Images\\\" [ref=e42] [url=\\\"https://www.google.com/search?sca_esv=[redacted-token]&sxsrf=[redacted-token]&udm=2&fbs=[redacted-token]\\\"]\\n      - listitem [ref=e931] [level=1]\\n        - link \\\"Videos\\\" [ref=e4] [url=\\\"https://www.google.com/search?sca_esv=[redacted-token]&sxsrf=[redacted-token]&udm=vids&fbs=[redacted-token]\\\"]\\n      - listitem [ref=e934] [level=1]\\n        - link \\\"Forums\\\" [ref=e45] [url=\\\"https://www.google.com/search?sca_esv=[redacted-token]&sxsrf=[redacted-token]&udm=forums&fbs=[redacted-token]\\\"]\\n      - listitem [ref=e937] [level=1]\\n        - link \\\"Shopping\\\" [ref=e47] [url=\\\"https://www.google.com/search?sca_esv=[redacted-token]&sxsrf=[redacted-token]&udm=28&fbs=[redacted-token]\\\"]\\n      - listitem [ref=e940] [level=1]\\n        - link \\\"News\\\" [ref=e49] [url=\\\"https://www.google.com/search?sca_esv=[redacted-token]&sxsrf=[redacted-token]&q=speed+of+light+in+metres+per+second&tbm=nws&source=lnms&fbs=[redacted-token]\\\"]\\n      - listitem [ref=e943] [level=1]\\n        - button \\\"More filters\\\" [ref=e944] [collapsed]\\n          - generic \\\"More filters\\\" [ref=e945]\\n            - text \\\"More\\\"\\n    - button \\\"Tools\\\" [ref=e982] [collapsed]\\n  - heading \\\"Search Results\\\" [ref=e55] [level=1]\\n  - main [ref=e57]\\n    - heading \\\"Unit converter\\\" [ref=e58] [level=2]\\n    - combobox \\\"Unit category\\\" [ref=e8] [value=\\\"Speed\\\"] [collapsed]\\n  ",
+   "isError": false
+  }
+ ],
+ "finalText": "The Google results for \"speed of light in metres per second\" show 299,792,458 metres per second. Wikipedia, Britannica and Space.com each say so in their result snippets.\n\nANSWER: 299792458\nBLOCKED: no",
+ "result": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 4,
+  "duration_ms": 42221,
+  "total_cost_usd": 0.12036870000000001,
+  "usage": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 27466,
+   "cache_read_input_tokens": 65647,
+   "output_tokens": 392,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 27466,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 77,
+     "cache_read_input_tokens": 17777,
+     "cache_creation_input_tokens": 23851,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 23851
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ },
+ "images": 0,
+ "score": {
+  "id": "google-light",
+  "group": "protected",
+  "site": "Google Search",
+  "setup": "browz",
+  "success": true,
+  "correct": true,
+  "visited": true,
+  "blocked": false,
+  "blockedSelf": false,
+  "signatures": [],
+  "answer": "299792458",
+  "steps": 3,
+  "turns": 4,
+  "tokens": {
+   "input": 10,
+   "output": 392,
+   "cacheRead": 65647,
+   "cacheCreate": 27466,
+   "total": 93515
+  },
+  "costUsd": 0.12036870000000001,
+  "wallMs": 59798,
+  "timedOut": false,
+  "error": null
+ }
+}

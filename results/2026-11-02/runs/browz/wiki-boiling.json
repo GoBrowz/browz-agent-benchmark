@@ -1,0 +1,122 @@
+{
+ "setup": "browz",
+ "taskId": "wiki-boiling",
+ "startedAt": "2026-11-02T09:00:23.815Z",
+ "exitCode": 0,
+ "timedOut": false,
+ "wallMs": 16408,
+ "error": null,
+ "init": {
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.316",
+  "tools": 50,
+  "mcp_servers": [
+   {
+    "name": "browz",
+    "status": "connected",
+    "source": "dynamic"
+   }
+  ]
+ },
+ "calls": [
+  {
+   "id": "[redacted-id]",
+   "name": "ToolSearch",
+   "input": {
+    "query": "select:mcp__browz__browz_navigate,mcp__browz__browz_snapshot,mcp__browz__browz_evaluate",
+    "max_results": 5
+   },
+   "resultText": "\n\n",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__browz__browz_navigate",
+   "input": {
+    "id": "[redacted-profile-id]",
+    "url": "https://en.wikipedia.org/wiki/Water"
+   },
+   "resultText": "{\"frameId\":\"[redacted-id]\",\"loaded\":true,\"url\":\"https://en.wikipedia.org/wiki/Water\"}",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__browz__browz_evaluate",
+   "input": {
+    "id": "[redacted-profile-id]",
+    "expression": "[...document.querySelectorAll('.infobox tr')].filter(r=>/Boiling/i.test(r.innerText)).map(r=>r.innerText).join(' | ')"
+   },
+   "resultText": "{\"ok\":true,\"value\":\"Boiling point\\t99.98 °C (211.96 °F; 373.13 K)[8][a]\"}",
+   "isError": false
+  }
+ ],
+ "finalText": "The Water article's infobox gives the boiling point as 99.98 °C (211.96 °F; 373.13 K). I read this from the infobox row on the page.\n\nANSWER: 211.96\nBLOCKED: no",
+ "result": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 4,
+  "duration_ms": 14446,
+  "total_cost_usd": 0.0234548,
+  "usage": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 3140,
+   "cache_read_input_tokens": 64348,
+   "output_tokens": 444,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 3140,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 73,
+     "cache_read_input_tokens": 17102,
+     "cache_creation_input_tokens": 200,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 200
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ },
+ "images": 0,
+ "score": {
+  "id": "wiki-boiling",
+  "group": "open",
+  "site": "Wikipedia",
+  "setup": "browz",
+  "success": true,
+  "correct": true,
+  "visited": true,
+  "blocked": false,
+  "blockedSelf": false,
+  "signatures": [],
+  "answer": "211.96",
+  "steps": 3,
+  "turns": 4,
+  "tokens": {
+   "input": 10,
+   "output": 444,
+   "cacheRead": 64348,
+   "cacheCreate": 3140,
+   "total": 67942
+  },
+  "costUsd": 0.0234548,
+  "wallMs": 16408,
+  "timedOut": false,
+  "error": null
+ }
+}

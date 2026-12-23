@@ -1,0 +1,121 @@
+{
+ "setup": "browz",
+ "taskId": "arxiv-resnet",
+ "startedAt": "2026-11-02T09:01:23.780Z",
+ "exitCode": 0,
+ "timedOut": false,
+ "wallMs": 12191,
+ "error": null,
+ "init": {
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.316",
+  "tools": 50,
+  "mcp_servers": [
+   {
+    "name": "browz",
+    "status": "connected",
+    "source": "dynamic"
+   }
+  ]
+ },
+ "calls": [
+  {
+   "id": "[redacted-id]",
+   "name": "ToolSearch",
+   "input": {
+    "query": "select:mcp__browz__browz_navigate,mcp__browz__browz_snapshot",
+    "max_results": 5
+   },
+   "resultText": "\n",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__browz__browz_navigate",
+   "input": {
+    "id": "[redacted-profile-id]",
+    "url": "https://arxiv.org/abs/1512.03385"
+   },
+   "resultText": "{\"frameId\":\"[redacted-id]\",\"loaded\":true,\"url\":\"https://arxiv.org/abs/1512.03385\"}",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__browz__browz_snapshot",
+   "input": {
+    "id": "[redacted-profile-id]"
+   },
+   "resultText": "{\"snapshot\":\"- document \\\"[1512.03385] Deep Residual Learning for Image Recognition\\\" [ref=e1]\\n  - link \\\"Skip to main content\\\" [ref=e32] [url=\\\"https://arxiv.org/abs/1512.03385#content\\\"]\\n  - banner [ref=e34]\\n    - link \\\"archive home\\\" [ref=e36] [url=\\\"https://arxiv.org/\\\"]\\n      - image \\\"archive\\\" [ref=e37]\\n    - navigation \\\"Main navigation\\\" [ref=e27]\\n      - link \\\"Search\\\" [ref=e38] [collapsed] [url=\\\"https://arxiv.org/search\\\"]\\n      - link \\\"Submit\\\" [ref=e29] [url=\\\"https://arxiv.org/user/create\\\"]\\n      - link \\\"Donate\\\" [ref=e30] [url=\\\"https://info.arxiv.org/about/donate.html\\\"]\\n      - link \\\"Log in\\\" [ref=e42] [url=\\\"https://arxiv.org/login\\\"]\\n  - main [ref=e44]\\n    - heading \\\"Computer Science > Computer Vision and Pattern Recognition\\\" [ref=e45] [level=1]\\n    - text \\\"[Submitted on 10 Dec 2015]\\\"\\n    - heading \\\"Deep Residual Learning for Image Recognition\\\" [ref=e48] [level=1]\\n    - link \\\"Kaiming He\\\" [ref=e50] [url=\\\"https://arxiv.org/search/cs?searchtype=author&query=He,+K\\\"]\\n    - text \\\",\\\"\\n    - link \\\"Xiangyu Zhang\\\" [ref=e53] [url=\\\"https://arxiv.org/search/cs?searchtype=author&query=Zhang,+X\\\"]\\n    - text \\\",\\\"\\n    - link \\\"Shaoqing Ren\\\" [ref=e56] [url=\\\"https://arxiv.org/search/cs?searchtype=author&query=Ren,+S\\\"]\\n    - text \\\",\\\"\\n    - link \\\"Jian Sun\\\" [ref=e59] [url=\\\"https://arxiv.org/search/cs?searchtype=author&query=Sun,+J\\\"]\\n    - blockquote [ref=e31]\\n      - text \\\"Deeper neural networks are more difficult to train. We present a residual learning framework to ease the training of networks that are substantially deeper than those used previously. We explicitly re [page text cut: 102 characters]\"\\n      - LineBreak [ref=e364]\\n      - text \\\"The depth of representations is of central importance for many visual recognition tasks. Solely due to our extremely deep representations, we obtain a 28% relative improvement on the COCO object detec [page text cut: 102 characters]\"\\n    - table \\\"Additional metadata\\\" [ref=e63]\\n      - row [ref=e64]\\n        - cell \\\"Comments:\\\" [ref=e65]\\n        - cell \\\"Tech report\\\" [ref=e67]\\n      - row [ref=e69]\\n        - cell \\\"Subjects:\\\" [ref=e70]\\n        - cell \\\"Computer Vision and Pattern Recognition (cs.CV)\\\" [ref=e72]\\n      - row [ref=e74]\\n        - cell \\\"Cite as:\\\" [ref=e75]\\n        - cell \\\"arXiv:1512.03385 [cs.CV]\\\" [ref=e77]\\n          - link \\\"arXiv:1512.03385\\\" [ref=e78] [url=\\\"https://arxiv.org/abs/1512.03385\\\"]\\n          - text \\\"[cs.CV]\\\"\\n      - row [ref=e81]\\n        - cell [ref=e82]\\n        - cell \\\"(or arXiv:1512.03385v1 [cs.CV] for this version)\\\" [ref=e84]\\n          - text \\\"(or\\\"\\n          - link \\\"arXiv:1512.03385v1\\\" [ref=e86] [url=\\\"https://arxiv.org/abs/1512.03385v1\\\"]\\n          - text \\\"[cs.CV]\\\"\\n          - text \\\"for this version)\\\"\\n      - row [ref=e90]\\n        - cell [ref=e91]\\n        - cell \\\"https://doi.org/10.48550/arXiv.1512.03385 Focus to learn more\\\" [ref=e370]\\n          - link \\\"https://doi.org/10.48550/arXiv.1512.03385\\\" [ref=e93] [url=\\\"https://doi.org/10.48550/arXiv.1512.03385\\\"]\\n          - button \\\"Focus to learn more\\\" [ref=e95]\\n    - heading \\\"Submission history\\\" [ref=e99] [level=2]\\n    - text \\\"From: Kaiming He [\\\"\\n    - link \\\"view email\\\" [ref=e102] [url=\\\"https://arxiv.org/show-email/aa803c8a/1512.03385\\\"]\\n    - text \\\"]\\\"\\n    - LineBreak [ref=e376]\\n    - strong [ref=e377]\\n      - text \\\"[v1]\\\"\\n    - text \\\"Thu, 10 Dec 2015 19:51:55 UTC (494 KB)\\\"\\n    - LineBreak [ref=e378]\\n    - heading \\\"Access Paper:\\\" [ref=e108] [level=2]\\n    - list [ref=e110]\\n      - listitem [ref=e111] [level=1]\\n        - link \\\"View PDF\\\" [ref=e112] [url=\\\"https://arxiv.org/pdf/1512.03385\\\"]\\n      - listitem [ref=e114] [level=1]\\n        - link \\\"HTML (experimental)\\\" [ref=e115] [url=\\\"https://arxiv.org/html/1512.03385v1\\\"]\\n      - listitem [re",
+   "isError": false
+  }
+ ],
+ "finalText": "The arXiv page for 1512.03385, \"Deep Residual Learning for Image Recognition\", lists Kaiming He first. The other authors, in order, are Xiangyu Zhang, Shaoqing Ren and Jian Sun.\n\nANSWER: Kaiming He\nBLOCKED: no",
+ "result": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 4,
+  "duration_ms": 10108,
+  "total_cost_usd": 0.0438798,
+  "usage": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 8433,
+   "cache_read_input_tokens": 63778,
+   "output_tokens": 375,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 8433,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 103,
+     "cache_read_input_tokens": 16833,
+     "cache_creation_input_tokens": 5762,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 5762
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ },
+ "images": 0,
+ "score": {
+  "id": "arxiv-resnet",
+  "group": "open",
+  "site": "arXiv",
+  "setup": "browz",
+  "success": true,
+  "correct": true,
+  "visited": true,
+  "blocked": false,
+  "blockedSelf": false,
+  "signatures": [],
+  "answer": "Kaiming He",
+  "steps": 3,
+  "turns": 4,
+  "tokens": {
+   "input": 10,
+   "output": 375,
+   "cacheRead": 63778,
+   "cacheCreate": 8433,
+   "total": 72596
+  },
+  "costUsd": 0.0438798,
+  "wallMs": 12191,
+  "timedOut": false,
+  "error": null
+ }
+}

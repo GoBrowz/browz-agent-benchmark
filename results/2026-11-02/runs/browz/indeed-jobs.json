@@ -1,0 +1,142 @@
+{
+ "setup": "browz",
+ "taskId": "indeed-jobs",
+ "startedAt": "2026-11-02T09:27:01.634Z",
+ "exitCode": 0,
+ "timedOut": false,
+ "wallMs": 34124,
+ "error": null,
+ "init": {
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.316",
+  "tools": 50,
+  "mcp_servers": [
+   {
+    "name": "browz",
+    "status": "connected",
+    "source": "dynamic"
+   }
+  ]
+ },
+ "calls": [
+  {
+   "id": "[redacted-id]",
+   "name": "ToolSearch",
+   "input": {
+    "query": "select:mcp__browz__browz_navigate,mcp__browz__browz_snapshot,mcp__browz__browz_act,mcp__browz__browz_wait",
+    "max_results": 4
+   },
+   "resultText": "\n\n\n",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__browz__browz_navigate",
+   "input": {
+    "id": "[redacted-profile-id]",
+    "url": "https://www.indeed.com/jobs?q=software+engineer&l=remote"
+   },
+   "resultText": "{\"frameId\":\"[redacted-id]\",\"loaded\":true,\"url\":\"https://www.indeed.com/jobs?q=software+engineer&l=remote\"}",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__browz__browz_snapshot",
+   "input": {
+    "id": "[redacted-profile-id]"
+   },
+   "resultText": "{\"snapshot\":\"- document \\\"Just a moment...\\\" [ref=e1]\\n  - navigation [ref=e8]\\n    - link \\\"Indeed Home\\\" [ref=e9] [url=\\\"https://www.indeed.com/\\\"]\\n      - image \\\"Indeed logo\\\" [ref=e10]\\n    - list [ref=e11]\\n      - listitem [ref=e12] [level=1]\\n        - link \\\"Find jobs\\\" [ref=e13] [url=\\\"https://www.indeed.com/\\\"]\\n      - listitem [ref=e15] [level=1]\\n        - link \\\"Company Reviews\\\" [ref=e16] [url=\\\"https://www.indeed.com/companies\\\"]\\n      - listitem [ref=e18] [level=1]\\n        - link \\\"Find salaries\\\" [ref=e19] [url=\\\"https://www.indeed.com/career/salaries\\\"]\\n    - list [ref=e21]\\n      - listitem [ref=e22] [level=1]\\n        - link \\\"Upload your resume\\\" [ref=e23] [url=\\\"https://www.indeed.com/promo/resume\\\"]\\n      - listitem [ref=e25] [level=1]\\n        - link \\\"Sign in\\\" [ref=e26] [url=\\\"https://secure.indeed.com/account/login?hl=en&continue=https%3A%2F%2Fwww.indeed.com\\\"]\\n      - listitem [ref=e28] [level=1]\\n        - link \\\"Employers / Post Job\\\" [ref=e29] [url=\\\"https://www.indeed.com/hire?hl=en&ikw=gnav-header-hire&isid=employerlink\\\"]\\n  - main [ref=e6]\\n    - heading \\\"Additional Verification Required\\\" [ref=e31] [level=1]\\n    - paragraph [ref=e33]\\n      - text \\\"Your Ray ID for this request is [redacted-id]\\\"\\n    - main [ref=e35]\\n      - heading [ref=e36] [level=2]\\n      - paragraph [ref=e37]\\n      - Iframe \\\"Widget containing a Cloudflare security challenge\\\" [ref=e7]\\n    - link \\\"Return home →\\\" [ref=e3] [url=\\\"https://www.indeed.com/\\\"]\\n      - text \\\"Return home\\\"\\n      - text \\\"→\\\"\\n    - paragraph [ref=e4]\\n      - link \\\"Troubleshooting Cloudflare Errors\\\" [ref=e40] [url=\\\"https://www.indeed.com/help/job-seekers/articles/33465379855501-cloudflare-errors-basic-troubleshooting?hl=en\\\"]\\n    - paragraph [ref=e5]\\n      - text \\\"Need more help?\\\"\\n      - link \\\"Contact us\\\" [ref=e43] [url=\\\"https://www.indeed.com/support/contact\\\"]\\n\",\"title\":\"Just a moment...\",\"truncated\":false,\"url\":\"https://www.indeed.com/jobs?q=software+engineer&l=remote\"}",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__browz__browz_wait",
+   "input": {
+    "id": "[redacted-profile-id]",
+    "timeMs": 8000
+   },
+   "resultText": "{\"matched\":true,\"url\":\"https://www.indeed.com/jobs?q=software+engineer&l=remote\",\"waitedMs\":8001}",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__browz__browz_snapshot",
+   "input": {
+    "id": "[redacted-profile-id]"
+   },
+   "resultText": "{\"snapshot\":\"- document \\\"Just a moment...\\\" [ref=e1]\\n  - navigation [ref=e8]\\n    - link \\\"Indeed Home\\\" [ref=e9] [url=\\\"https://www.indeed.com/\\\"]\\n      - image \\\"Indeed logo\\\" [ref=e10]\\n    - list [ref=e11]\\n      - listitem [ref=e12] [level=1]\\n        - link \\\"Find jobs\\\" [ref=e13] [url=\\\"https://www.indeed.com/\\\"]\\n      - listitem [ref=e15] [level=1]\\n        - link \\\"Company Reviews\\\" [ref=e16] [url=\\\"https://www.indeed.com/companies\\\"]\\n      - listitem [ref=e18] [level=1]\\n        - link \\\"Find salaries\\\" [ref=e19] [url=\\\"https://www.indeed.com/career/salaries\\\"]\\n    - list [ref=e21]\\n      - listitem [ref=e22] [level=1]\\n        - link \\\"Upload your resume\\\" [ref=e23] [url=\\\"https://www.indeed.com/promo/resume\\\"]\\n      - listitem [ref=e25] [level=1]\\n        - link \\\"Sign in\\\" [ref=e26] [url=\\\"https://secure.indeed.com/account/login?hl=en&continue=https%3A%2F%2Fwww.indeed.com\\\"]\\n      - listitem [ref=e28] [level=1]\\n        - link \\\"Employers / Post Job\\\" [ref=e29] [url=\\\"https://www.indeed.com/hire?hl=en&ikw=gnav-header-hire&isid=employerlink\\\"]\\n  - main [ref=e6]\\n    - heading \\\"Additional Verification Required\\\" [ref=e31] [level=1]\\n    - paragraph [ref=e33]\\n      - text \\\"Your Ray ID for this request is [redacted-id]\\\"\\n    - main [ref=e35]\\n      - heading [ref=e36] [level=2]\\n      - paragraph [ref=e37]\\n      - Iframe \\\"Widget containing a Cloudflare security challenge\\\" [ref=e7]\\n    - link \\\"Return home →\\\" [ref=e3] [url=\\\"https://www.indeed.com/\\\"]\\n      - text \\\"Return home\\\"\\n      - text \\\"→\\\"\\n    - paragraph [ref=e4]\\n      - link \\\"Troubleshooting Cloudflare Errors\\\" [ref=e40] [url=\\\"https://www.indeed.com/help/job-seekers/articles/33465379855501-cloudflare-errors-basic-troubleshooting?hl=en\\\"]\\n    - paragraph [ref=e5]\\n      - text \\\"Need more help?\\\"\\n      - link \\\"Contact us\\\" [ref=e43] [url=\\\"https://www.indeed.com/support/contact\\\"]\\n\",\"title\":\"Just a moment...\",\"truncated\":false,\"url\":\"https://www.indeed.com/jobs?q=software+engineer&l=remote\"}",
+   "isError": false
+  }
+ ],
+ "finalText": "I couldn't get the job title. Indeed showed a Cloudflare \"Additional Verification Required\" page (title \"Just a moment...\") when I opened the remote \"software engineer\" search. It still showed after an 8-second wait. I didn't try to solve the challenge, so I never saw any job listings.\n\nANSWER: NONE\nBLOCKED: yes",
+ "result": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 6,
+  "duration_ms": 32697,
+  "total_cost_usd": 0.04021770000000001,
+  "usage": {
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 5941,
+   "cache_read_input_tokens": 103557,
+   "output_tokens": 607,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 5941,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 117,
+     "cache_read_input_tokens": 19022,
+     "cache_creation_input_tokens": 1081,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1081
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ },
+ "images": 0,
+ "score": {
+  "id": "indeed-jobs",
+  "group": "protected",
+  "site": "Indeed",
+  "setup": "browz",
+  "success": false,
+  "correct": false,
+  "visited": true,
+  "blocked": true,
+  "blockedSelf": true,
+  "signatures": [
+   "just-a-moment"
+  ],
+  "answer": null,
+  "steps": 5,
+  "turns": 6,
+  "tokens": {
+   "input": 14,
+   "output": 607,
+   "cacheRead": 103557,
+   "cacheCreate": 5941,
+   "total": 110119
+  },
+  "costUsd": 0.04021770000000001,
+  "wallMs": 34124,
+  "timedOut": false,
+  "error": null
+ }
+}

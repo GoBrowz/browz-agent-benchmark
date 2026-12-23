@@ -1,0 +1,113 @@
+{
+ "setup": "playwright",
+ "taskId": "google-light",
+ "startedAt": "2026-11-02T09:13:45.997Z",
+ "exitCode": 0,
+ "timedOut": false,
+ "wallMs": 19066,
+ "error": null,
+ "init": {
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.316",
+  "tools": 39,
+  "mcp_servers": [
+   {
+    "name": "playwright",
+    "status": "connected",
+    "source": "dynamic"
+   }
+  ]
+ },
+ "calls": [
+  {
+   "id": "[redacted-id]",
+   "name": "ToolSearch",
+   "input": {
+    "query": "select:mcp__playwright__browser_navigate,mcp__playwright__browser_type,mcp__playwright__browser_snapshot,mcp__playwright__browser_press_key",
+    "max_results": 10
+   },
+   "resultText": "\n\n\n",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__playwright__browser_navigate",
+   "input": {
+    "url": "https://www.google.com/search?q=speed+of+light+in+metres+per+second"
+   },
+   "resultText": "### Ran Playwright code\n```js\nawait page.goto('https://www.google.com/search?q=speed+of+light+in+metres+per+second');\n```\n### Page\n- Page URL: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dspeed%2Bof%2Blight%2Bin%2Bmetres%2Bper%2Bsecond%26sei%3D[redacted-token]&q=[redacted-token]\n- Page Title: https://www.google.com/search?q=speed+of+light+in+metres+per+second&sei=[redacted-token]\n- HTTP status: 429\n- Console: 2 errors, 1 warnings\n### Snapshot\n- [Snapshot](.playwright-mcp/page-2026-11-02T09-13-58-831Z.yml)\n### Events\n- New console entries: .playwright-mcp/console-2026-11-02T09-13-56-574Z.log#L1-L4",
+   "isError": false
+  }
+ ],
+ "finalText": "Google returned a block page (HTTP 429, \"sorry\" page) instead of search results, so I stopped. I didn't try to get around it.\n\nANSWER: NONE\nBLOCKED: yes",
+ "result": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 3,
+  "duration_ms": 8222,
+  "total_cost_usd": 0.0193285,
+  "usage": {
+   "input_tokens": 8,
+   "cache_creation_input_tokens": 2966,
+   "cache_read_input_tokens": 46285,
+   "output_tokens": 282,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 2966,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 66,
+     "cache_read_input_tokens": 16590,
+     "cache_creation_input_tokens": 538,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 538
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ },
+ "images": 0,
+ "score": {
+  "id": "google-light",
+  "group": "protected",
+  "site": "Google Search",
+  "setup": "playwright",
+  "success": false,
+  "correct": false,
+  "visited": true,
+  "blocked": true,
+  "blockedSelf": true,
+  "signatures": [
+   "google-sorry"
+  ],
+  "answer": null,
+  "steps": 2,
+  "turns": 3,
+  "tokens": {
+   "input": 8,
+   "output": 282,
+   "cacheRead": 46285,
+   "cacheCreate": 2966,
+   "total": 49541
+  },
+  "costUsd": 0.0193285,
+  "wallMs": 19066,
+  "timedOut": false,
+  "error": null
+ }
+}

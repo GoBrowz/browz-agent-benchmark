@@ -1,0 +1,118 @@
+{
+ "setup": "playwright",
+ "taskId": "coursera-learning",
+ "startedAt": "2026-11-02T09:07:19.371Z",
+ "exitCode": 0,
+ "timedOut": false,
+ "wallMs": 17449,
+ "error": null,
+ "init": {
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.316",
+  "tools": 39,
+  "mcp_servers": [
+   {
+    "name": "playwright",
+    "status": "connected",
+    "source": "dynamic"
+   }
+  ]
+ },
+ "calls": [
+  {
+   "id": "[redacted-id]",
+   "name": "ToolSearch",
+   "input": {
+    "query": "select:mcp__playwright__browser_navigate,mcp__playwright__browser_snapshot,mcp__playwright__browser_type,mcp__playwright__browser_click",
+    "max_results": 10
+   },
+   "resultText": "\n\n\n",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__playwright__browser_navigate",
+   "input": {
+    "url": "https://www.coursera.org/search?query=Learning%20How%20to%20Learn"
+   },
+   "resultText": "### Ran Playwright code\n```js\nawait page.goto('https://www.coursera.org/search?query=Learning%20How%20to%20Learn');\n```\n### Page\n- Page URL: https://www.coursera.org/search?query=Learning%20How%20to%20Learn\n- Page Title: Coursera | Online Courses From Top Universities. Join for Free\n### Snapshot\n- [Snapshot](.playwright-mcp/page-2026-11-02T09-07-28-401Z.yml)\n### Events\n- New console entries: .playwright-mcp/console-2026-11-02T09-07-26-802Z.log#L1-L23",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__playwright__browser_snapshot",
+   "input": {},
+   "resultText": "### Page\n- Page URL: https://www.coursera.org/search?query=Learning%20How%20to%20Learn\n- Page Title: Coursera | Online Courses From Top Universities. Join for Free\n- Console: 1 errors, 1 warnings\n### Snapshot\n```yaml\n- generic [ref=e4]:\n  - generic [ref=e6]:\n    - link \"Skip to main content\" [ref=e737] [cursor=pointer]:\n      - /url: \"#main\"\n    - navigation [ref=e7]:\n      - navigation \"Banner\" [ref=e13]:\n        - list [ref=e14]:\n          - listitem [ref=e15]:\n            - link \"For Individuals\" [ref=e16] [cursor=pointer]:\n              - /url: https://www.coursera.org/\n          - listitem [ref=e18]:\n            - link \"For Businesses\" [ref=e19] [cursor=pointer]:\n              - /url: https://www.coursera.org/business?utm_content=corp-to-home-for-enterprise&utm_campaign=website&utm_medium=coursera&utm_source=header&utm_term=b-out\n          - listitem [ref=e21]:\n            - link \"For Universities\" [ref=e22] [cursor=pointer]:\n              - /url: https://www.coursera.org/campus?utm_content=corp-to-landing-for-campus&utm_campaign=website&utm_medium=coursera&utm_source=header&utm_term=b-out\n          - listitem [ref=e24]:\n            - link \"For Governments\" [ref=e25] [cursor=pointer]:\n              - /url: https://www.coursera.org/government?utm_content=corp-to-landing-for-government&utm_campaign=website&utm_medium=coursera&utm_source=header&utm_term=b-out\n      - generic [ref=e30]:\n        - generic [ref=e31]:\n          - link \"Coursera\" [ref=e33] [cursor=pointer]:\n            - /url: /\n            - img \"Coursera\" [ref=e36]\n          - button \"Explore our catalog\" [ref=e41] [cursor=pointer]:\n            - generic [ref=e42]: Explore\n          - button \"Degrees\" [ref=e47] [cursor=pointer]\n        - search [ref=e52]:\n          - generic [ref=e56]:\n            - combobox \"Search catalog\" [ref=e57]: Learning How to Learn\n            - generic [ref=e58]:\n              - button \"Clear search\" [ref=e59] [cursor=pointer]\n              - button \"Search\" [ref=e64] [cursor=pointer]\n            - group [aria-hidden]\n        - generic [ref=e67]:\n          - button \"Log In\" [ref=e69] [cursor=pointer]\n          - button \"Join for Free\" [ref=e72] [cursor=pointer]\n  - main [ref=e74]:\n    - region \"Search Results Frame\" [ref=e80]:\n      - generic [ref=e83]:\n        - generic [ref=e86]:\n          - generic [ref=e87]: \"More to explore:\"\n          - generic [ref=e90]:\n            - button \"barbara oakley learning how to learn\" [ref=e92] [cursor=pointer]\n            - 'button \"learning how to learn: powerful mental tools to help you master tough subjects lifelong learning\" [ref=e95] [cursor=pointer]'\n            - button \"《learning how to learn》\" [ref=e98] [cursor=pointer]\n            - button \"learning how to learn (deep teaching solutions)\" [ref=e101] [cursor=pointer]\n            - button \"how to learn a language\" [ref=e104] [cursor=pointer]\n            - button \"how to learn anything\" [ref=e107] [cursor=pointer]\n            - 'button \"learning how to learn: powerful\" [ref=e110] [cursor=pointer]'\n            - button \"learning how to learn in personal development\" [ref=e113] [cursor=pointer]\n            - button \"learning how to learn time management\" [ref=e116] [cursor=pointer]\n            - button \"learning how to use ai\" [ref=e119] [cursor=pointer]\n        - separator [aria-hidden] [ref=e122]\n        - generic [ref=e123]:\n          - heading \"Results for \\\"Learning How to Learn\\\"\" [level=2] [ref=e128]\n          - generic [ref=e134]:\n            - button \"Filter & Sort\" [ref=e135] [cursor=pointer]\n            - separator [aria-hidden] [ref=e140]\n            - generic [ref=e141]:\n              - button \"Topic\" [ref=e143] [cursor=pointer]\n              - button \"Duration\" [ref=e149] [cursor=pointer]\n              - button \"Learning Product\" [ref=e155] [cursor=pointer]\n              - button \"Language\" [ref=e161] [cursor=pointer]\n              - button \"Level\" [ref=e167] [cursor=pointer]\n              - generic [ref=e172]:\n                - ",
+   "isError": false
+  }
+ ],
+ "finalText": "On Coursera, the search results list \"Learning How to Learn: Powerful mental tools to help you master tough subjects\" as offered by Deep Teaching Solutions. It is marked as a course and a bestseller, rated 4.8 from 93K reviews.\n\nI took this from the search results page and did not open the course page. A separate course, \"Learning How To Learn for Youth\", is offered by Arizona State University, but that is a different course.\n\nANSWER: Deep Teaching Solutions\nBLOCKED: no",
+ "result": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 4,
+  "duration_ms": 13672,
+  "total_cost_usd": 0.0767819,
+  "usage": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 16554,
+   "cache_read_input_tokens": 63559,
+   "output_tokens": 419,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 16554,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 166,
+     "cache_read_input_tokens": 17080,
+     "cache_creation_input_tokens": 13636,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 13636
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ },
+ "images": 0,
+ "score": {
+  "id": "coursera-learning",
+  "group": "open",
+  "site": "Coursera",
+  "setup": "playwright",
+  "success": true,
+  "correct": true,
+  "visited": true,
+  "blocked": false,
+  "blockedSelf": false,
+  "signatures": [],
+  "answer": "Deep Teaching Solutions",
+  "steps": 3,
+  "turns": 4,
+  "tokens": {
+   "input": 10,
+   "output": 419,
+   "cacheRead": 63559,
+   "cacheCreate": 16554,
+   "total": 80542
+  },
+  "costUsd": 0.0767819,
+  "wallMs": 17449,
+  "timedOut": false,
+  "error": null
+ }
+}

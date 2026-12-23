@@ -1,0 +1,121 @@
+{
+ "setup": "browz",
+ "taskId": "gh-linux-branch",
+ "startedAt": "2026-11-02T09:02:47.360Z",
+ "exitCode": 0,
+ "timedOut": false,
+ "wallMs": 18826,
+ "error": null,
+ "init": {
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.316",
+  "tools": 50,
+  "mcp_servers": [
+   {
+    "name": "browz",
+    "status": "connected",
+    "source": "dynamic"
+   }
+  ]
+ },
+ "calls": [
+  {
+   "id": "[redacted-id]",
+   "name": "ToolSearch",
+   "input": {
+    "query": "select:mcp__browz__browz_navigate,mcp__browz__browz_snapshot",
+    "max_results": 5
+   },
+   "resultText": "\n",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__browz__browz_navigate",
+   "input": {
+    "id": "[redacted-profile-id]",
+    "url": "https://github.com/torvalds/linux"
+   },
+   "resultText": "{\"frameId\":\"[redacted-id]\",\"loaded\":true,\"url\":\"https://github.com/torvalds/linux\"}",
+   "isError": false
+  },
+  {
+   "id": "[redacted-id]",
+   "name": "mcp__browz__browz_snapshot",
+   "input": {
+    "id": "[redacted-profile-id]"
+   },
+   "resultText": "{\"snapshot\":\"- document \\\"GitHub - torvalds/linux: Linux kernel source tree · GitHub\\\" [ref=e1]\\n  - link \\\"Skip to content\\\" [ref=e215] [url=\\\"https://github.com/torvalds/linux#start-of-content\\\"]\\n  - banner [ref=e255]\\n    - heading \\\"Navigation Menu\\\" [ref=e256] [level=2]\\n    - button \\\"Toggle navigation\\\" [ref=e261] [collapsed]\\n    - link \\\"Homepage\\\" [ref=e265] [url=\\\"https://github.com/\\\"]\\n    - link \\\"Sign in\\\" [ref=e269] [url=\\\"https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Ftorvalds%2Flinux\\\"]\\n  - main [ref=e753]\\n    - sectionheader \\\"Global navigation menu\\\" [ref=e776]\\n      - navigation \\\"Breadcrumbs\\\" [ref=e779]\\n        - list [ref=e780]\\n          - listitem [ref=e781] [level=1]\\n            - link \\\"torvalds\\\" [ref=e782] [url=\\\"https://github.com/torvalds\\\"]\\n          - listitem [ref=e784] [level=1]\\n            - link \\\"linux\\\" [ref=e785] [url=\\\"https://github.com/torvalds/linux\\\"]\\n      - heading \\\"Repository navigation\\\" [ref=e788] [level=2]\\n      - navigation \\\"Repository\\\" [ref=e789]\\n        - list [ref=e790]\\n          - listitem [ref=e792] [level=1]\\n            - link \\\"Code\\\" [ref=e793] [url=\\\"https://github.com/torvalds/linux\\\"]\\n          - listitem [ref=e798] [level=1]\\n            - link \\\"Actions\\\" [ref=e799] [url=\\\"https://github.com/torvalds/linux/actions\\\"]\\n          - listitem [ref=e804] [level=1]\\n            - link \\\"Projects\\\" [ref=e805] [url=\\\"https://github.com/torvalds/linux/projects\\\"]\\n          - listitem [ref=e810] [level=1]\\n            - link \\\"Security and quality\\\" [ref=e811] [url=\\\"https://github.com/torvalds/linux/security\\\"]\\n          - listitem [ref=e816] [level=1]\\n            - link \\\"Insights\\\" [ref=e817] [url=\\\"https://github.com/torvalds/linux/pulse\\\"]\\n    - sectionheader [ref=e851]\\n      - image \\\"torvalds\\\" [ref=e857]\\n      - strong [ref=e859]\\n        - link \\\"linux\\\" [ref=e860] [url=\\\"https://github.com/torvalds/linux\\\"]\\n      - text \\\"Public\\\"\\n      - list [ref=e863]\\n        - listitem [ref=e864] [level=1]\\n          - link \\\"You must be signed in to change notification settings\\\" [ref=e865] [url=\\\"https://github.com/login?return_to=%2Ftorvalds%2Flinux\\\"]\\n            - text \\\"Notifications\\\"\\n        - listitem [ref=e872] [level=1]\\n          - link \\\"You must be signed in to fork a repository\\\" [ref=e873] [url=\\\"https://github.com/login?return_to=%2Ftorvalds%2Flinux\\\"]\\n            - text \\\"Fork\\\"\\n            - text \\\"(\\\"\\n            - text \\\"67k\\\"\\n            - text \\\")\\\"\\n        - listitem [ref=e883] [level=1]\\n          - link \\\"Star (254k)\\\" [ref=e884] [url=\\\"https://github.com/login?return_to=%2Ftorvalds%2Flinux\\\"]\\n            - text \\\"Star\\\"\\n            - text \\\"(\\\"\\n            - text \\\"254k\\\"\\n            - text \\\")\\\"\\n    - button \\\"master branch\\\" [ref=e955] [collapsed]\\n      - text \\\"master\\\"\\n    - link \\\"Go to Branches page\\\" [ref=e982] [url=\\\"https://github.com/torvalds/linux/branches\\\"]\\n    - link \\\"Go to Tags page\\\" [ref=e985] [url=\\\"https://github.com/torvalds/linux/tags\\\"]\\n    - button \\\"Go to file\\\" [ref=e1001]\\n    - button \\\"Code\\\" [ref=e1004] [collapsed]\\n    - heading \\\"Latest commit\\\" [ref=e1023] [level=2]\\n    - heading \\\"History\\\" [ref=e1028] [level=2]\\n    - link \\\"View commit history for this file.\\\" [ref=e1038] [url=\\\"https://github.com/torvalds/linux/commits/master/\\\"]\\n    - heading \\\"Folders and files\\\" [ref=e1044] [level=2]\\n    - table \\\"Folders and files\\\" [ref=e1046]\\n      - rowgroup [ref=e1047]\\n        - row [ref=e1048]\\n          - columnheader \\\"Name\\\" [ref=e1051]\\n          - columnheader \\\"Last commit message\\\" [ref=e1053]\\n          - columnheader \\\"Last commit date\\\" [ref=e1056]\\n      - row [ref=e1060]\\n        - cell \\\"Documentation, (Directory)\\\" [ref=e1069]\\n          - link \\\"Documentation, (Directory)\\\" [ref=e1076] [url=\\\"https://github.com/torvalds/linux/tree/master/Documentation\\\"]\\n            - text \\\"Documentation\\\"\\n        - cell [ref=e1077]\\n        - cell [ref=e107",
+   "isError": false
+  }
+ ],
+ "finalText": "The repository page shows the branch selector set to \"master\". The file links and the commit history link also point to `master`.\n\nANSWER: master\nBLOCKED: no",
+ "result": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 4,
+  "duration_ms": 16470,
+  "total_cost_usd": 0.0584119,
+  "usage": {
+   "input_tokens": 8,
+   "cache_creation_input_tokens": 12640,
+   "cache_read_input_tokens": 46959,
+   "output_tokens": 314,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 12640,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 51,
+     "cache_read_input_tokens": 16672,
+     "cache_creation_input_tokens": 10130,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 10130
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  }
+ },
+ "images": 0,
+ "score": {
+  "id": "gh-linux-branch",
+  "group": "open",
+  "site": "GitHub",
+  "setup": "browz",
+  "success": true,
+  "correct": true,
+  "visited": true,
+  "blocked": false,
+  "blockedSelf": false,
+  "signatures": [],
+  "answer": "master",
+  "steps": 3,
+  "turns": 4,
+  "tokens": {
+   "input": 8,
+   "output": 314,
+   "cacheRead": 46959,
+   "cacheCreate": 12640,
+   "total": 59921
+  },
+  "costUsd": 0.0584119,
+  "wallMs": 18826,
+  "timedOut": false,
+  "error": null
+ }
+}

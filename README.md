@@ -23,7 +23,9 @@ Check it from the raw logs in this kit, with no browser and no account:
 node score.mjs results/2026-11-02
 ```
 
-It re-scores every run record in `results/2026-11-02/runs/` and prints the score table and a per-site table.
+It re-scores all 100 run records in `results/2026-11-02/runs/` (50 tasks, two setups) and prints the score table and a
+per-site table. `npm test` checks the same numbers. What the logs hold, and what was taken out of them, is under
+[The published logs](#the-published-logs).
 
 ## Run it yourself (one command)
 
@@ -109,8 +111,31 @@ node redact.mjs runs/<date>             # redact in place, then scan
 
 The runner already passes every record through `redact.mjs` before writing it. It removes API keys and bearer tokens,
 OAuth client ids in URLs, email addresses, home and temp folder paths, this machine's host and user names, and private
-and public IP addresses. The published logs went through the same redaction; one more change was made to them: an open
-model's name in one Hugging Face listing, which is also another browser's product name, is shown as `<name>`.
+and public IP addresses. It does not catch everything: a site can put your IP address in a link in an encoded form
+(Google's "unusual traffic" page does, in the `q=` value of its `/sorry/` address), so read the logs before you share them.
+
+## The published logs
+
+`results/2026-11-02/runs/browz/` and `runs/playwright/` hold one JSON file per task, 100 in all: every tool call with
+its input and the start of its result (at most 4,000 characters), the agent's final text, turns, tokens, cost, wall time
+and the score. No screenshots were kept, only the calls that took them.
+
+The logs were edited before publishing. None of the edits changes a score: the edited logs give exactly the
+`scores.json` and `summary.json` of the original run. In place of the original text you will see:
+
+| Shown as | What was there |
+|---|---|
+| `[redacted-ip]` | our IP address, where a site printed it on a block page |
+| `[redacted-token]` | tracking, session and sign-in values in web addresses, including the encoded IP address in Google's `/sorry/` links |
+| `[redacted-id]` | request, browser frame and tool call ids |
+| `[redacted-profile-id]` | the id of the temporary Browz session |
+| `[redacted-path]` | folders and files on the machine that ran the benchmark |
+| `[redacted-email]` | email addresses shown on a page |
+| `[redacted-name]` | an open model's name in one Hugging Face listing, which is also another browser's product name |
+| `[page text cut: N characters]` | the rest of a page passage longer than 300 characters; the first 200 are kept |
+
+The page text in the logs belongs to the sites it came from and is quoted only as the record of what the agent saw.
+The MIT license covers our own files, not that text.
 
 ## Submit a result
 
@@ -129,9 +154,9 @@ submitted result that comes with its run folder, whatever it shows.
 | `scorer.mjs` | the scoring rules (pure functions) |
 | `redact.mjs` | redaction and the leak scan |
 | `tasks.json` | the 50 tasks and their checks |
-| `results/2026-11-02/` | our published run: `meta.json`, `summary.json`, `scores.json`, `runs/` |
+| `results/2026-11-02/` | our published run: `meta.json`, `summary.json`, `scores.json`, and the redacted logs in `runs/` |
 | `test/` | `npm test`: the kit's own tests, with a stub in place of Claude |
 
 ## License
 
-MIT, see [LICENSE](LICENSE). Copyright (c) 2026 Covenant Alpha Pty Ltd.
+MIT, see [LICENSE](LICENSE); page text quoted in the logs stays with its owners. Copyright (c) 2026 Covenant Alpha Pty Ltd.
