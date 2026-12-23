@@ -109,10 +109,17 @@ node redact.mjs runs/<date> --check     # scan only
 node redact.mjs runs/<date>             # redact in place, then scan
 ```
 
-The runner already passes every record through `redact.mjs` before writing it. It removes API keys and bearer tokens,
-OAuth client ids in URLs, email addresses, home and temp folder paths, this machine's host and user names, and private
-and public IP addresses. It does not catch everything: a site can put your IP address in a link in an encoded form
-(Google's "unusual traffic" page does, in the `q=` value of its `/sorry/` address), so read the logs before you share them.
+The runner already passes every record through `redact.mjs` before writing it. It removes:
+
+- API keys and bearer tokens, OAuth client ids, email addresses, home and temp folder paths, and this machine's host and
+  user names;
+- private and public IP addresses, written out or hidden in a link: percent-encoded, inside a base64 or base64url token,
+  or in a parameter that carries one (Google's "unusual traffic" page puts yours in the `q=` value of its `/sorry/` link);
+- tracking, session and sign-in values in web addresses, and request, browser frame, temporary profile and tool call ids.
+
+If you saved a run with an older copy of this kit, run the second command on it before you share it: earlier versions
+missed encoded addresses. No tool catches everything. A site can still show your city or postcode, or hide an address in
+a form of its own, so read the logs before you share them.
 
 ## The published logs
 
